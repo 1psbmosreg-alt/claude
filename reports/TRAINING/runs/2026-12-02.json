@@ -1,0 +1,149 @@
+{
+  "run_date": "2026-12-02",
+  "window_from": "01.12.2026",
+  "fetch_mode": "страницы",
+  "events": [
+    {
+      "event_id": "RU-FPA-kruglyy-stol-ii-smar-2026-11",
+      "date_event": "2026-11-30",
+      "group": "РФ",
+      "country": "Россия",
+      "org": "ФПА РФ / СМАР",
+      "type": "иное",
+      "summary": "30.11.2026 в ФПА РФ в рамках федерального проекта Союза молодых адвокатов России «Научная адвокатура» прошёл круглый стол «Искусственный интеллект в деятельности адвоката: риски и перспективы» (смешанный формат, более 170 участников; приветствие президента ФПА РФ, доклады советников ФПА РФ и представителей региональных палат). Обсуждались: возможности применения ИИ в работе адвоката и международный опыт; последствия использования непроверенных ответов нейросетей; границы допустимого применения ИИ и ответственность адвоката за результат; использование ИИ по уголовным и гражданским делам, анализ материалов уголовного дела, формирование правовой позиции и проверка аргументации; ИИ как инструмент повышения квалификации адвоката; распознавание речи с сохранением адвокатской тайны. Сообщение ФПА РФ опубликовано 01.12.2026.",
+      "level": "М1",
+      "impact": "Перечень тем, которые ФПА РФ и СМАР выносят на обсуждение (границы применения, ответственность, тайна, уголовные дела), — ориентир для содержания модулей М1 и М3; формат — круглый стол, а не программа обучения.",
+      "verification": "ПРОВЕРЕНО",
+      "url": "https://fparf.ru/news/fpa/razvitie-tekhnologiy-ne-otmenyaet-vedushchuyu-rol-advokata/",
+      "change": "новое",
+      "importance": 2
+    },
+    {
+      "event_id": "ES-ICAM-copilot-taller-2ed-2026-12",
+      "date_event": "2026-12-18",
+      "group": "II",
+      "country": "Испания",
+      "org": "ICAM",
+      "type": "курс_ИИ",
+      "summary": "01.12.2026 ICAM открыла запись на вторую сессию практикума «Microsoft Copilot en la práctica jurídica» — 18.12.2026, 9:30, актовый зал ICAM (Мадрид) и онлайн; повод — все очные места первой сессии заняты (по заголовку связанного материала ICAM — более 800 онлайн-регистраций). Практикум входит в стратегию ICAM AVANZA и программу «Digitaliza tu despacho» (ICAM и его фонд), проводит ADA Cloud S.L.: десять сценариев использования Copilot (подготовка встреч с клиентами, резюме материалов дела, сравнение договоров, черновики процессуальных документов), живая демонстрация на вымышленных документах, формулирование инструкций и проверка результатов; защита персональных данных, профессиональная тайна и проверка человеком — в соответствии с Guía ICAM по ИИ.",
+      "level": "М2",
+      "impact": "Пример массового практикума коллегии на офисном инструменте с готовым набором из десяти сценариев и обязательным блоком проверки и тайны — модель для модуля М2; спрос (повторная сессия) подтверждает формат.",
+      "verification": "ПРОВЕРЕНО",
+      "url": "https://web.icam.es/el-icam-abre-una-segunda-edicion-del-taller-de-microsoft-copilot-en-la-practica-juridica-el-18-de-diciembre/",
+      "change": "новое",
+      "importance": 2
+    }
+  ],
+  "unreachable": [
+    {
+      "code": "AU-LIV-01",
+      "name": "Хаб по ИИ (ресурсы и видео CPD on Demand)",
+      "url": "https://www.liv.asn.au/aihub",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "AU-LIV-03",
+      "name": "Видеокурс CPD: генеративный ИИ и цифровая грамотность",
+      "url": "https://www.liv.asn.au/itemdetail?iProductCode=CPDVID000180",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "BE-AVB-01",
+      "name": "Academy AVOCATS.BE — «Nos formations»",
+      "url": "https://academy.avocats.be/formations",
+      "reason": "нет ответа (таймаут или обрыв соединения)"
+    },
+    {
+      "code": "BE-OVB-02",
+      "name": "Kennisbank «Opleidingen»",
+      "url": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/opleidingen",
+      "reason": "HTTP 429 — сайт ограничил частоту запросов"
+    },
+    {
+      "code": "ES-CGAE-01",
+      "name": "Раздел «Formación» Abogacía Española",
+      "url": "https://www.abogacia.es/formacion/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "FR-PAR-01",
+      "name": "Академия ИИ Парижской коллегии адвокатов",
+      "url": "https://www.avocatparis.org/le-barreau-de-paris-lance-son-academie-ia-pour-former-les-avocats-une-intelligence-artificielle",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "FR-SKL-01",
+      "name": "Платформа Skilia (курс ИИ для адвокатов)",
+      "url": "https://formation.lefebvre-dalloz.fr/skilia",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "GB-LS-03",
+      "name": "Мероприятия секции Risk and Compliance",
+      "url": "https://communities.lawsociety.org.uk/risk-and-compliance/events",
+      "reason": "HTTP 405 — сайт отклоняет автоматический запрос"
+    },
+    {
+      "code": "IL-IBA-02",
+      "name": "Повышение квалификации 2023 (онлайн-семинары)",
+      "url": "https://www.israelbar.org.il/magazine/online_seminars_2023/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "SG-LSS-03",
+      "name": "Law Gazette: раздел для членов",
+      "url": "https://lawgazette.com.sg/category/members/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "SG-MINLAW-01",
+      "name": "Запуск руководства по генеративному ИИ в юридическом секторе",
+      "url": "https://www.mlaw.gov.sg/launch-of-guide-for-using-generative-artificial-intelligence-in-the-legal-sector/",
+      "reason": "HTTP 404 — страница не найдена (адрес устарел)"
+    },
+    {
+      "code": "US-ABA-01",
+      "name": "Центр инноваций ABA: ИИ",
+      "url": "https://www.americanbar.org/groups/centers_commissions/center-for-innovation/artificial-intelligence/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-02",
+      "name": "Центр инноваций ABA: ИИ и юридическое образование",
+      "url": "https://www.americanbar.org/groups/centers_commissions/center-for-innovation/artificial-intelligence/ai-in-legal-education/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-03",
+      "name": "Центр инноваций ABA: вебинары по ИИ (архив)",
+      "url": "https://www.americanbar.org/groups/centers_commissions/center-for-innovation/artificial-intelligence/past-webinars/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-05",
+      "name": "ABA Learning Center (CLE): курсы по ИИ",
+      "url": "https://learningcenter.americanbar.org/courses?courses%5Bquery%5D=artificial+intelligence",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-06",
+      "name": "Legal Technology Resource Center (Law Practice Division)",
+      "url": "https://www.americanbar.org/groups/law_practice/resources/legal-technology-resource-center/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-TX-TBCLE-01",
+      "name": "Календарь мероприятий и вебкастов",
+      "url": "https://www.texasbarcle.com/new/EventsCalendar.asp",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-TX-TBCLE-02",
+      "name": "Список курсов",
+      "url": "https://www.texasbarcle.com/new/courselist.asp",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    }
+  ],
+  "source_proposals": [],
+  "notes": "Инструмент WebFetch в этой сессии недоступен; страницы плана загружены запасным способом через curl (fetch_pages.py): 80 из 98 открылись. Статус ПРОВЕРЕНО означает, что страница первоисточника открыта curl в этом запуске. Помимо фрагментов с датами окна, тексты страниц сравнены с загрузкой 01.12.2026 на предмет новых строк об ИИ. Круглый стол ФПА РФ состоялся 30.11.2026, сообщение ФПА РФ опубликовано 01.12.2026 в 17:31 (в окне; в отчёт 01.12.2026 не попало). Сообщение ICAM о второй сессии практикума Copilot датировано 01.12.2026 (метаданные страницы); первая сессия (30.11.2026) прежними запусками как событие не учтена. Вне окна: Prawo.pl, 16.06.2026 — NRA (Польша) дополнила Zbiór Zasad Etyki Adwokackiej i Godności Zawodu новым § 23e о технологических инструментах, включая ИИ (вспомогательный характер, тайна, личная ответственность, информирование клиента по запросу, компетентность для оценки ограничений и рисков), и изменила § 19 ust. 6; дата постановления по статье — «последнее пленарное заседание» перед 16.06.2026; постановление NRA не открывалось; в накопительной таблице события нет (до начала мониторинга). Вне предмета: ФПА РФ, 01.12.2026 — приём документов «Хрустальной Фемиды», психологические навыки адвоката, работа со СМИ, курс медиации, конкурс сайтов, форум бизнес-омбудсмена; ФПА РФ, 02.12.2026 — вебинар (банкротство, судебные доверенности; без ИИ); АП МО, 01.12.2026 — пособие о защите в КС РФ, «что вступает в силу в декабре» (переход на отечественное ПО); АПРО, 01–02.12.2026 — решения Совета, круглый стол о БЮП; OAM, ČAK, AWAK, Advokatsamfundet (Швеция, Дания), Suomen Asianajajat, Law Society of NSW — материалы без ИИ. Отметка «printed on 02/12/2026» (Law Society) — служебная подпись сайта. Реестр: SG-MINLAW-01 по-прежнему 404. Поиск: 8 запросов WebSearch (standard) на русском, немецком, английском, французском, итальянском, нидерландском, польском, корейском; новых материалов об обучении ИИ, датированных 01–02.12.2026, выдача не дала."
+}
