@@ -1,0 +1,10 @@
+{
+  "agent_code": "CL",
+  "period": {
+    "start": "2026-11-27",
+    "end": "2026-12-04"
+  },
+  "generated_at": "2026-12-04",
+  "items": [],
+  "coverage_note": "Проверено: выполнено 42 из 42 запросов (Великобритания и Ирландия — 27, Австралия и Новая Зеландия — 11, Залив — 4), поисков по доменам 6 (все группы шага 1), вызовов Legal Data Hunter 3 (search по UK, IE; по AU, NZ; по SDT, BTAS, судам Шотландии и Северной Ирландии — решений об ИИ за период нет). Поиски по judiciary.uk, caselaw.nationalarchives.gov.uk, sra.org.uk, austlii.edu.au, nzlii.org и difccourts.ae дали нерелевантную выдачу и переформулированы. Выгрузка AI Hallucination Cases Database проверена по странам зоны: новых решений сверх учтённых ранее нет. Недоступно: нет. Новых материалов зоны за период, подтверждённых по правилам, не найдено. Исключено: Practice Direction No. 06 of 2026 Северной Ирландии (подписана 23.11.2026, опубликована 24.11.2026) — до периода, уже указана в отчёте за 03.12.2026; статья в журнале Law Society of Scotland о деле Your Home Partners (шериф, ИИ-ссылки на несуществующие решения First-tier Tribunal) — вторичный комментарий, решение известно с марта 2026 года; самообращение Pinsent Masons в SRA — уже в отчёте за 24.11.2026; Mitchell Fuller v Madison Branson Lawyers, The Poinciana Penthouse Villas, R (LYC) v DPP и Kavanagh v Atlassian — ранее учтены или исключены; речь Sir Colin Birss (20.11.2026) — речь. Отследить: вступление в силу PD 06/2026 Северной Ирландии 06.01.2027; Practice Direction CPRC по докладу CJC; пересмотр SC Gen 23 (NSW); обжалование решения SDT по делу Kumar; запуск ИИ-сервисов судов ADGM. Чужая зона: нет."
+}
