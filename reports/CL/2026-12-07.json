@@ -1,0 +1,10 @@
+{
+  "agent_code": "CL",
+  "period": {
+    "start": "2026-11-30",
+    "end": "2026-12-07"
+  },
+  "generated_at": "2026-12-07",
+  "items": [],
+  "coverage_note": "ОХВАТ НЕПОЛНЫЙ: Legal Data Hunter недоступен (исчерпан дневной лимит бесплатного тарифа), решения о санкциях проверены только по веб-источникам и выгрузке AI Hallucination Cases Database. Проверено: выполнено 42 из 42 запросов (Великобритания и Ирландия — 27, Австралия и Новая Зеландия — 11, Залив — 4), поисков по доменам 6 (все группы шага 1), вызовов Legal Data Hunter 0 из 3 (все три вернули отказ по лимиту). Поиски по judiciary.uk, caselaw.nationalarchives.gov.uk, sra.org.uk, austlii.edu.au, nzlii.org и difccourts.ae дали общую или устаревшую выдачу. Выгрузка AI Hallucination Cases Database проверена по странам зоны: новых решений сверх учтённых ранее нет. Недоступно: Legal Data Hunter. Новых материалов зоны за период, подтверждённых по правилам, не найдено. Исключено: Practice Direction No. 06 of 2026 Северной Ирландии — до периода, уже в отчёте за 03.12.2026; Mitchell Fuller v Madison Branson Lawyers, The Poinciana Penthouse Villas, Kavanagh v Atlassian — ранее учтены или исключены; речи Sir Colin Birss и Mrs Justice Joanna Smith — речи. Отследить: вступление в силу PD 06/2026 Северной Ирландии 06.01.2027; Practice Direction CPRC по докладу CJC; пересмотр SC Gen 23 (NSW); обжалование решения SDT по делу Kumar; запуск ИИ-сервисов судов ADGM. Чужая зона: нет."
+}
