@@ -1,0 +1,10 @@
+{
+  "agent_code": "CL",
+  "period": {
+    "start": "2026-12-01",
+    "end": "2026-12-08"
+  },
+  "generated_at": "2026-12-08",
+  "items": [],
+  "coverage_note": "Проверено: выполнено 42 из 42 запросов (Великобритания и Ирландия — 27, Австралия и Новая Зеландия — 11, Залив — 4), поисков по доменам 6 (все группы шага 1), вызовов Legal Data Hunter 3 (решений об ИИ за период нет). Поиски по judiciary.uk, caselaw.nationalarchives.gov.uk, sra.org.uk, austlii.edu.au, nzlii.org и difccourts.ae дали общую или устаревшую выдачу и переформулированы. Выгрузка AI Hallucination Cases Database проверена по странам зоны. Недоступно: нет. Новых материалов зоны за период, подтверждённых по правилам, не найдено. Исключено: Inland Fireworks Pty Ltd v SafeWork NSW [2026] NSWIRComm 1130 (30.11.2026; ChatGPT указал несуществующий адрес для подачи заявления, заявление признано поданным с пропуском срока и отклонено) — опубликовано на AustLII 30.11.2026, до периода, в прошлые отчёты не попало; Mitchell Fuller v Madison Branson Lawyers, The Poinciana Penthouse Villas, Kavanagh v Atlassian — ранее учтены или исключены; Hancox (EAT, сентябрь 2026), Rodney v Gee'z Micro Bar (апрель 2026), самообращение сотрудников Sarker Solicitors (октябрь 2026) — вне периода; речи Sir Colin Birss, Mrs Justice Joanna Smith и Chancellor of the High Court — речи. Отследить: вступление в силу PD 06/2026 Северной Ирландии 06.01.2027; Practice Direction CPRC по докладу CJC; пересмотр SC Gen 23 (NSW); обжалование решения SDT по делу Kumar; запуск ИИ-сервисов судов ADGM. Чужая зона: решение Верховного суда Украины (25.11.2026) из выгрузки — не зона CL."
+}
