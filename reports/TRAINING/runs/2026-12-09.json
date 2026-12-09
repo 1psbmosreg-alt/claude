@@ -1,0 +1,176 @@
+{
+  "run_date": "2026-12-09",
+  "window_from": "08.12.2026",
+  "fetch_mode": "страницы",
+  "events": [
+    {
+      "event_id": "ES-CGAE-help-ia-derechos-humanos-2026-12",
+      "date_event": "2026-12-09",
+      "group": "II",
+      "country": "Испания",
+      "org": "CGAE (Abogacía Española) / Совет Европы, HELP",
+      "type": "курс_ИИ",
+      "summary": "09.12.2026 в Consejo General de la Abogacía Española (Мадрид) проводится мероприятие по запуску курса HELP Совета Европы «Artificial Intelligence and Human Rights» (проект HELP in the EU IV; финансирование — программа ЕС «Правосудие» 2021–2027). По программе (draft programme, 08:30–17:00): введение в программу HELP; Рамочная конвенция Совета Европы об ИИ — от принципов прав человека к гарантиям; Регламент ЕС об ИИ и основные права (Европейское бюро по ИИ, онлайн); оценка систем ИИ высокого риска — риски для основных прав и их снижение (FRA, онлайн); ресурсный центр CEPEJ по киберправосудию и ИИ; практическая сессия «Адвокат, судья и ИИ-инструмент — кто отвечает?»; запуск тьюторского курса HELP (платформа, модули, методология, планирование, оценка) для международной и испанской групп.",
+      "level": "М3",
+      "impact": "Готовая европейская программа-специализация «ИИ и права человека» (Рамочная конвенция СЕ, Регламент ЕС об ИИ, ответственность адвоката) в формате тьюторского курса — материал для модуля специализаций М3.",
+      "verification": "ПРОВЕРЕНО",
+      "url": "https://www.abogacia.es/wp-content/uploads/2026/12/Programme-HELP-AI-HR-Launch-event-9-December-Madrid-002.pdf",
+      "change": "новое",
+      "importance": 2
+    }
+  ],
+  "unreachable": [
+    {
+      "code": "AU-LIV-01",
+      "name": "Хаб по ИИ (ресурсы и видео CPD on Demand)",
+      "url": "https://www.liv.asn.au/aihub",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "AU-LIV-03",
+      "name": "Видеокурс CPD: генеративный ИИ и цифровая грамотность",
+      "url": "https://www.liv.asn.au/itemdetail?iProductCode=CPDVID000180",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "BE-AVB-01",
+      "name": "Academy AVOCATS.BE — «Nos formations»",
+      "url": "https://academy.avocats.be/formations",
+      "reason": "нет ответа (таймаут или обрыв соединения)"
+    },
+    {
+      "code": "BE-OVB-02",
+      "name": "Kennisbank «Opleidingen»",
+      "url": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/opleidingen",
+      "reason": "HTTP 429 — сайт ограничил частоту запросов"
+    },
+    {
+      "code": "ES-CGAE-01",
+      "name": "Раздел «Formación» Abogacía Española",
+      "url": "https://www.abogacia.es/formacion/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "ES-CGAE-02",
+      "name": "Программа цифровых компетенций Upro (включая ИИ)",
+      "url": "https://www.abogacia.es/formacion/programa-de-competencias-digitales/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "ES-CGAE-03",
+      "name": "Курс «Адвокатура, ИИ, нейроправа и метавселенная»",
+      "url": "https://www.abogacia.es/formacion/curso-de-especializacion-abogacia-inteligencia-artificial-neuroderechos-y-metaverso/",
+      "reason": "HTTP 200, но страница без содержимого (вероятно, защита от автоматических запросов)"
+    },
+    {
+      "code": "FR-PAR-01",
+      "name": "Академия ИИ Парижской коллегии адвокатов",
+      "url": "https://www.avocatparis.org/le-barreau-de-paris-lance-son-academie-ia-pour-former-les-avocats-une-intelligence-artificielle",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "FR-SKL-01",
+      "name": "Платформа Skilia (курс ИИ для адвокатов)",
+      "url": "https://formation.lefebvre-dalloz.fr/skilia",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "GB-LS-03",
+      "name": "Мероприятия секции Risk and Compliance",
+      "url": "https://communities.lawsociety.org.uk/risk-and-compliance/events",
+      "reason": "HTTP 405 — сайт отклоняет автоматический запрос"
+    },
+    {
+      "code": "IL-IBA-02",
+      "name": "Повышение квалификации 2023 (онлайн-семинары)",
+      "url": "https://www.israelbar.org.il/magazine/online_seminars_2023/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "NZ-NZLS-02",
+      "name": "Хаб по ИИ",
+      "url": "https://www.lawsociety.org.nz/professional-practice/aihub/",
+      "reason": "HTTP 200, но страница без содержимого (вероятно, защита от автоматических запросов)"
+    },
+    {
+      "code": "NZ-NZLS-04",
+      "name": "Раздел о непрерывном профессиональном развитии",
+      "url": "https://www.lawsociety.org.nz/professional-practice/continuing-professional-development/",
+      "reason": "HTTP 200, но страница без содержимого (вероятно, защита от автоматических запросов)"
+    },
+    {
+      "code": "NZ-NZLS-05",
+      "name": "Новость о выпуске руководства по генеративному ИИ",
+      "url": "https://www.lawsociety.org.nz/news/newsroom/law-society-releases-generative-ai-guidance-for-lawyers/",
+      "reason": "HTTP 200, но страница без содержимого (вероятно, защита от автоматических запросов)"
+    },
+    {
+      "code": "RU-APKK-01",
+      "name": "АП Краснодарского края — новости (на сайте ФПА)",
+      "url": "https://fparf.ru/news/chamber/advokatskaya-palata-krasnodarskogo-kraya/",
+      "reason": "нет ответа (таймаут или обрыв соединения)"
+    },
+    {
+      "code": "RU-FPA-06",
+      "name": "ФПА РФ — рубрика «Искусственный интеллект»",
+      "url": "https://fparf.ru/rubric/iskusstvennyy-intellekt/",
+      "reason": "нет ответа (таймаут или обрыв соединения)"
+    },
+    {
+      "code": "SG-LSS-03",
+      "name": "Law Gazette: раздел для членов",
+      "url": "https://lawgazette.com.sg/category/members/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "SG-MINLAW-01",
+      "name": "Запуск руководства по генеративному ИИ в юридическом секторе",
+      "url": "https://www.mlaw.gov.sg/launch-of-guide-for-using-generative-artificial-intelligence-in-the-legal-sector/",
+      "reason": "HTTP 404 — страница не найдена (адрес устарел)"
+    },
+    {
+      "code": "US-ABA-01",
+      "name": "Центр инноваций ABA: ИИ",
+      "url": "https://www.americanbar.org/groups/centers_commissions/center-for-innovation/artificial-intelligence/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-02",
+      "name": "Центр инноваций ABA: ИИ и юридическое образование",
+      "url": "https://www.americanbar.org/groups/centers_commissions/center-for-innovation/artificial-intelligence/ai-in-legal-education/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-03",
+      "name": "Центр инноваций ABA: вебинары по ИИ (архив)",
+      "url": "https://www.americanbar.org/groups/centers_commissions/center-for-innovation/artificial-intelligence/past-webinars/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-05",
+      "name": "ABA Learning Center (CLE): курсы по ИИ",
+      "url": "https://learningcenter.americanbar.org/courses?courses%5Bquery%5D=artificial+intelligence",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-06",
+      "name": "Legal Technology Resource Center (Law Practice Division)",
+      "url": "https://www.americanbar.org/groups/law_practice/resources/legal-technology-resource-center/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-TX-TBCLE-01",
+      "name": "Календарь мероприятий и вебкастов",
+      "url": "https://www.texasbarcle.com/new/EventsCalendar.asp",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-TX-TBCLE-02",
+      "name": "Список курсов",
+      "url": "https://www.texasbarcle.com/new/courselist.asp",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    }
+  ],
+  "source_proposals": [],
+  "notes": "Инструмент WebFetch в этой сессии недоступен; страницы плана загружены запасным способом через curl (fetch_pages.py): 73 из 98 открылись с содержимым; ES-CGAE-03, NZ-NZLS-02, NZ-NZLS-04, NZ-NZLS-05 ответили HTTP 200 без текста — внесены в недоступные. Статус ПРОВЕРЕНО означает, что страница первоисточника открыта curl в этом запуске. Помимо фрагментов с датами окна, тексты страниц сравнены с предыдущими загрузками на предмет новых строк об ИИ; на страницах реестра новых материалов об обучении ИИ в окне 08–09.12.2026 не найдено. Событие CGAE/HELP найдено через поиск: страница анонса на abogacia.es (agenda) ответила HTTP 403, сведения взяты из программы мероприятия (PDF на abogacia.es, «Draft Programme | 9 December 2026»), открытой в этом запуске; страница Совета Европы о курсе HELP по ИИ ответила HTTP 403. Дата публикации анонса не установлена; событие проходит 09.12.2026 (в окне). Вне предмета: ФПА РФ, 08.12.2026 — международный правовой диалог, соглашение с Уполномоченным по защите прав предпринимателей в Москве, сотрудничество адвокатур СНГ, конференция «Петербургская трибуна», участие в обучении экспертов по линии ПОД/ФТ (без ИИ); АП МО, 08.12.2026 — презентация монографии «Сложные объекты интеллектуальных прав», комиссии ФПА РФ (без ИИ); AWAK — семинар «Digitaler Datenschutz & KI» 09.12.2026 в каталоге и ранее (не новый); Advokaten (Дания), 08.12.2026 — номер журнала 04/2026, в т. ч. исследовательская статья «Min forskning – AI og immigration» (не обучение); Advokatsamfundet (Швеция), ČAK, Law Society of BC, АПРО — материалы без ИИ. Отметка «printed on 09/12/2026» (Law Society) — служебная подпись сайта. Реестр: SG-MINLAW-01 по-прежнему 404. Поиск: 9 запросов WebSearch (standard) на русском, немецком, английском, французском, итальянском, испанском (2, в том числе уточняющий о курсе HELP), нидерландском, финском; других новых материалов об обучении ИИ, датированных 08–09.12.2026, выдача не дала (второй практикум ICAM по Copilot 18.12.2026 учтён 02.12.2026)."
+}
