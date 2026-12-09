@@ -1,0 +1,10 @@
+{
+  "agent_code": "CL",
+  "period": {
+    "start": "2026-12-02",
+    "end": "2026-12-09"
+  },
+  "generated_at": "2026-12-09",
+  "items": [],
+  "coverage_note": "Проверено: выполнено 42 из 42 запросов (Великобритания и Ирландия — 27, Австралия и Новая Зеландия — 11, Залив — 4), поисков по доменам 6 (все группы шага 1), вызовов Legal Data Hunter 3 (решений об ИИ за период нет). Поиски по judiciary.uk, caselaw.nationalarchives.gov.uk, sra.org.uk, austlii.edu.au, nzlii.org и difccourts.ae дали общую или устаревшую выдачу и переформулированы. Выгрузка AI Hallucination Cases Database проверена по странам зоны. Недоступно: нет. Новых материалов зоны за период, подтверждённых по правилам, не найдено. Исключено: интервью CEO SRA Sarah Rapson (Legal Futures, 07.12.2026: пилот SRA с Legora, Copilot, ИИ на этапе сортировки сообщений о нарушениях) — интервью СМИ, без правового значения; проект стратегии SRA 2027–2030 с упоминанием испытаний ИИ (Legal Futures, 30.11.2026) — до периода; Inland Fireworks v SafeWork NSW [2026] NSWIRComm 1130, Mitchell Fuller v Madison Branson Lawyers, The Poinciana Penthouse Villas, Kavanagh v Atlassian — ранее учтены или исключены; Lodhia v Twelve Trees [2026] EWHC 1889 (KB), предупреждение судьи LiP о 300-страничном skeleton (сентябрь 2026), самообращение сотрудников Sarker Solicitors (октябрь 2026) — вне периода. Отследить: вступление в силу PD 06/2026 Северной Ирландии 06.01.2027; Practice Direction CPRC по докладу CJC; пересмотр SC Gen 23 (NSW); обжалование решения SDT по делу Kumar; запуск ИИ-сервисов судов ADGM. Чужая зона: решение Верховного суда Украины (25.11.2026) из выгрузки — не зона CL."
+}
