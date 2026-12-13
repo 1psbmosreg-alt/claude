@@ -1,0 +1,182 @@
+{
+  "run_date": "2026-12-13",
+  "kind": "дополнение по решению владельца",
+  "fetch_mode": "страницы",
+  "events": [
+    {
+      "event_id": "IT-GOV-dlgs-179-2026-formazione-ia-2026-10",
+      "date_event": "2026-10-07",
+      "group": "II",
+      "country": "Италия",
+      "org": "Правительство Италии (d.lgs. 179/2026)",
+      "type": "обязательность_норматив",
+      "summary": "Законодательный декрет от 7 октября 2026 г. № 179 (GU № 234 от 08.10.2026, в силе с 23.10.2026), ст. 47. Программы первоначального и непрерывного обучения, которые ведут профессиональные ordini, включают курсы грамотности и обучения использованию систем ИИ: технические, правовые (в том числе Регламент ЕС об ИИ) и деонтологические аспекты. На каждый период оценки непрерывного обучения устанавливается минимальный объём часов; сам декрет его не называет. Национальные советы ordini в течение шести месяцев со дня вступления в силу (до 23.04.2027) приводят свои регламенты в соответствие.",
+      "level": "М1",
+      "impact": "Законодательная обязанность включить ИИ в непрерывное обучение адвокатов Италии; объём часов для адвокатуры определит Consiglio nazionale forense (так у diritto.it, 16.10.2026) — следить за его регламентом до 23.04.2027.",
+      "verification": "ПРОВЕРЕНО",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2026-10-07;179~art47",
+      "change": "новое",
+      "importance": 3
+    },
+    {
+      "event_id": "PL-NRA-kea-par23e-narzedzia-technologiczne-2026-06",
+      "date_event": "2026-06-12",
+      "group": "I",
+      "country": "Польша",
+      "org": "NRA",
+      "type": "обязательность_норматив",
+      "summary": "Решением NRA № 41/2026 от 12 июня 2026 г. Кодекс адвокатской этики дополнен § 23e; сводный текст объявлен решением Президиума NRA № 174/2026 от 23 июня 2026 г. Адвокат может использовать технологические инструменты, в том числе ИИ, только во вспомогательном характере. Использование не должно нарушать тайну, самостоятельность и личную роль адвоката в деле, интересы клиента; нельзя отказываться от собственной оценки и проверки результата. Клиента отдельно не уведомляют, если этого не требует закон; по запросу клиента адвокат называет инструменты и цель их использования. § 23e ust. 4: адвокат, использующий такие инструменты, должен обладать компетенциями, необходимыми для оценки их ограничений и рисков.",
+      "level": "М1",
+      "impact": "Этическая норма о компетентности в ИИ — прямой аргумент для обязательного базового модуля М1.",
+      "verification": "ПРОВЕРЕНО",
+      "url": "https://www.adwokatura.pl/admin/wgrane_pliki/file-zal-do-uchwaly-prezydium-nra-nr-1742026kodeksetykiadwokackiejtekst-jednolity-44572.pdf",
+      "change": "новое",
+      "importance": 3
+    },
+    {
+      "event_id": "CZ-CAK-strategie-ai-povinne-skoleni-2026-07",
+      "date_event": null,
+      "group": "I",
+      "country": "Чехия",
+      "org": "ČAK",
+      "type": "обязательность_норматив",
+      "summary": "Только по поисковой выдаче: статья pravniprostor.cz «Strategie České advokátní komory pro umělou inteligenci» при проверке 13.12.2026 ответила 403. По выдаче, представитель ČAK сообщил: обучение использованию ИИ сейчас необязательно, но палата хотела бы включить его в обязательную рамку обучения; основными пользователями ожидаются koncipienti. Правление утвердило только структуру трёхлетней стратегии по ИИ. Это намерение, а не принятое решение. Для контекста — страница открыта 13.12.2026: журнал ČAK «Advokátní deník» (07.08.2026) сообщает об утверждённой правлением «Strategii vzdělávání advokátů a advokátních koncipientů 2026–2029», которая, в частности, отвечает на «nástup umělé inteligence».",
+      "level": "М0",
+      "impact": "Возможный переход к обязательному обучению ИИ в Чехии, прежде всего для koncipienti (уровень М0); до решения палаты — только наблюдение.",
+      "verification": "НЕ ПРОВЕРЕНО",
+      "url": "https://pravniprostor.cz/clanky/ostatni-pravo/strategie-ceske-advokatni-komory-pro-umelou-inteligenci",
+      "change": "новое",
+      "importance": 2
+    }
+  ],
+  "rebuilt_reports": [
+    {
+      "run_date": "2026-11-11",
+      "event_id": "FR-CNB-dcn-formation-eleves-ia-2028-2026-11"
+    },
+    {
+      "run_date": "2026-11-13",
+      "event_id": "NL-NOVA-aanbevelingen-ai-herzien-campagne-2026-11"
+    },
+    {
+      "run_date": "2026-12-01",
+      "event_id": "CZ-CAK-seminar-ai-advokatni-praxe-2026-12"
+    }
+  ],
+  "registry_changes": [
+    {
+      "code": "FR-CNB-07",
+      "url": "https://cnb.avocat.fr/nos-evenements",
+      "change": "добавлена: календарь мероприятий CNB"
+    },
+    {
+      "code": "FR-CNB-08",
+      "url": "https://cnb.avocat.fr/nos-actualites",
+      "change": "добавлена: новость CNB от 10.11.2026 была пропущена — ленты новостей CNB не было в реестре"
+    },
+    {
+      "code": "ES-ICAB-01",
+      "url": "https://www.icab.es/es/formacion/",
+      "change": "добавлена вместо заблокированных страниц CGAE"
+    },
+    {
+      "code": "ES-ICAB-02",
+      "url": "https://www.icab.es/es/actualidad/noticias/",
+      "change": "добавлена вместо заблокированных страниц CGAE"
+    },
+    {
+      "code": "NZ-TLANZ-01",
+      "url": "https://www.thelawassociation.nz/events/",
+      "change": "добавлена вместо заблокированных страниц NZLS"
+    },
+    {
+      "code": "NZ-TLANZ-02",
+      "url": "https://www.thelawassociation.nz/cpd-library/",
+      "change": "добавлена вместо заблокированных страниц NZLS"
+    },
+    {
+      "code": "NZ-NZBA-01",
+      "url": "https://nzbar.org.nz/cpd-events",
+      "change": "добавлена вместо заблокированных страниц NZLS"
+    },
+    {
+      "code": "NZ-NZBA-02",
+      "url": "https://nzbar.org.nz/news",
+      "change": "добавлена вместо заблокированных страниц NZLS"
+    },
+    {
+      "code": "NZ-COURTS-01",
+      "url": "https://www.courtsofnz.govt.nz/going-to-court/practice-directions/practice-guidelines/all-benches/guidelines-for-use-of-generative-artificial-intelligence-in-courts-and-tribunals",
+      "change": "добавлена вместо заблокированных страниц NZLS"
+    },
+    {
+      "code": "BE-AVB-04",
+      "url": "https://avocats.be/sites/default/files/2026-09/30.04.2026-code-deontologie-version-francaise-en-vigueur-au-30.04.2026-4.pdf",
+      "change": "заменён адрес (прежний отвечал 404)"
+    },
+    {
+      "code": "SG-MINLAW-01",
+      "url": "https://www.mlaw.gov.sg/newsroom/news/launch-of-guide-for-using-generative-artificial-intelligence-in-the-legal-sector/",
+      "change": "заменён адрес (прежний отвечал 404)"
+    },
+    {
+      "code": "SG-MINLAW-02",
+      "url": "https://isomer-user-content.by.gov.sg/63/96ec38bc-1135-4581-93cf-ff93a2037c90/Guide_for_using_Generative_AI_in_the_Legal_Sector__Published_on_6_Mar_2026_.pdf",
+      "change": "заменён адрес (прежний отвечал 404)"
+    },
+    {
+      "code": "ES-CGAE-01",
+      "url": "https://www.abogacia.es/formacion/",
+      "change": "выведена из плана (статус «заблокирован»): сайт отдаёт пустую страницу на автоматические запросы"
+    },
+    {
+      "code": "ES-CGAE-02",
+      "url": "https://www.abogacia.es/formacion/programa-de-competencias-digitales/",
+      "change": "выведена из плана (статус «заблокирован»): сайт отдаёт пустую страницу на автоматические запросы"
+    },
+    {
+      "code": "ES-CGAE-03",
+      "url": "https://www.abogacia.es/formacion/curso-de-especializacion-abogacia-inteligencia-artificial-neuroderechos-y-metaverso/",
+      "change": "выведена из плана (статус «заблокирован»): сайт отдаёт пустую страницу на автоматические запросы"
+    },
+    {
+      "code": "ES-CGAE-04",
+      "url": "https://www.abogacia.es/publicaciones/ebooks/libro-blanco-inteligencia-artificial-y-abogacia/",
+      "change": "выведена из плана (статус «заблокирован»): сайт отдаёт пустую страницу на автоматические запросы"
+    },
+    {
+      "code": "NZ-NZLS-01",
+      "url": "https://www.lawsociety.org.nz/professional-practice/rules-and-maintaining-professional-standards/generative-ai-guidance-for-lawyers/",
+      "change": "выведена из плана (статус «заблокирован»): сайт с 07.12.2026 отдаёт пустую страницу на автоматические запросы"
+    },
+    {
+      "code": "NZ-NZLS-02",
+      "url": "https://www.lawsociety.org.nz/professional-practice/aihub/",
+      "change": "выведена из плана (статус «заблокирован»): сайт с 07.12.2026 отдаёт пустую страницу на автоматические запросы"
+    },
+    {
+      "code": "NZ-NZLS-03",
+      "url": "https://www.lawsociety.org.nz/professional-practice/continuing-professional-development/cpd-requirements/",
+      "change": "выведена из плана (статус «заблокирован»): сайт с 07.12.2026 отдаёт пустую страницу на автоматические запросы"
+    },
+    {
+      "code": "NZ-NZLS-04",
+      "url": "https://www.lawsociety.org.nz/professional-practice/continuing-professional-development/",
+      "change": "выведена из плана (статус «заблокирован»): сайт с 07.12.2026 отдаёт пустую страницу на автоматические запросы"
+    },
+    {
+      "code": "NZ-NZLS-05",
+      "url": "https://www.lawsociety.org.nz/news/newsroom/law-society-releases-generative-ai-guidance-for-lawyers/",
+      "change": "выведена из плана (статус «заблокирован»): сайт с 07.12.2026 отдаёт пустую страницу на автоматические запросы"
+    }
+  ],
+  "unreachable": [
+    {
+      "code": "—",
+      "name": "pravniprostor.cz — стратегия ČAK по ИИ",
+      "url": "https://pravniprostor.cz/clanky/ostatni-pravo/strategie-ceske-advokatni-komory-pro-umelou-inteligenci",
+      "reason": "HTTP 403 — доступ запрещён (13.12.2026)"
+    }
+  ],
+  "notes": "Стратегия ČAK по ИИ — «НЕ ПРОВЕРЕНО»: статья pravniprostor.cz 13.12.2026 ответила 403, сведения взяты из поисковой выдачи, дата события не установлена. Итальянский декрет 179/2026 не вошёл в отчёт 22.10.2026: тот запуск шёл в режиме «только_поиск», где статус «ПРОВЕРЕНО» невозможен. Поэтому декрет внесён этим дополнением. § 23e Кодекса этики NRA (12.06.2026) и стратегия ČAK появились до начала мониторинга (22.10.2026). Для трёх событий в пересобранных отчётах «ПРОВЕРЕНО» означает, что страница открыта при пересборке 13.12.2026, а не в день исходного запуска. Об этом сказано в тексте события и в примечаниях отчёта. Пересобраны только отчёты за 11.11, 13.11 и 01.12.2026. В отчётах между ними и до 11.12.2026 цифры динамики за 7 и 30 дней остались прежними, без трёх добавленных событий. Страницы NZLS и CGAE выведены из плана, потому что их сайты не отдают содержимое автоматическим запросам. Блокировки не обходятся. Новости этих органов теперь находит только поиск (WebSearch), а в режиме «только_поиск» их домены не попадают в список поиска. Когда сайты откроются, строки нужно вернуть в статус «активен». Метод пересборки: для каждой даты восстановлено состояние накопительной таблицы на тот день и взята версия реестра, действовавшая тогда. До добавления событий тот же скрипт воспроизвёл исходные отчёты байт в байт. Затем в отчёт добавлено одно событие и примечание о пересборке. Состояние для следующего планового запуска не изменилось: окно понедельника 14.12.2026 — от 11.12.2026."
+}
