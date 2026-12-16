@@ -1,0 +1,154 @@
+{
+  "run_date": "2026-12-16",
+  "window_from": "15.12.2026",
+  "fetch_mode": "страницы",
+  "events": [],
+  "unreachable": [
+    {
+      "code": "AU-LIV-01",
+      "name": "Хаб по ИИ (ресурсы и видео CPD on Demand)",
+      "url": "https://www.liv.asn.au/aihub",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "AU-LIV-03",
+      "name": "Видеокурс CPD: генеративный ИИ и цифровая грамотность",
+      "url": "https://www.liv.asn.au/itemdetail?iProductCode=CPDVID000180",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "BE-AVB-01",
+      "name": "Academy AVOCATS.BE — «Nos formations»",
+      "url": "https://academy.avocats.be/formations",
+      "reason": "нет ответа (таймаут или обрыв соединения)"
+    },
+    {
+      "code": "FR-PAR-01",
+      "name": "Академия ИИ Парижской коллегии адвокатов",
+      "url": "https://www.avocatparis.org/le-barreau-de-paris-lance-son-academie-ia-pour-former-les-avocats-une-intelligence-artificielle",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "FR-SKL-01",
+      "name": "Платформа Skilia (курс ИИ для адвокатов)",
+      "url": "https://formation.lefebvre-dalloz.fr/skilia",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "GB-LS-01",
+      "name": "Раздел «AI and lawtech» Law Society",
+      "url": "https://www.lawsociety.org.uk/topics/ai-and-lawtech",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "GB-LS-03",
+      "name": "Мероприятия секции Risk and Compliance",
+      "url": "https://communities.lawsociety.org.uk/risk-and-compliance/events",
+      "reason": "HTTP 405 — сайт отклоняет автоматический запрос"
+    },
+    {
+      "code": "IL-IBA-02",
+      "name": "Повышение квалификации 2023 (онлайн-семинары)",
+      "url": "https://www.israelbar.org.il/magazine/online_seminars_2023/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "RU-AG-01",
+      "name": "«Адвокатская газета» — Объявления / События",
+      "url": "https://www.advgazeta.ru/obiavleniya/sobytiya/",
+      "reason": "нет ответа (таймаут или обрыв соединения)"
+    },
+    {
+      "code": "RU-APKK-01",
+      "name": "АП Краснодарского края — новости (на сайте ФПА)",
+      "url": "https://fparf.ru/news/chamber/advokatskaya-palata-krasnodarskogo-kraya/",
+      "reason": "нет ответа (таймаут или обрыв соединения)"
+    },
+    {
+      "code": "RU-APRO-01",
+      "name": "АП Ростовской области — новости палаты",
+      "url": "https://apro.fparf.ru/news/chamber/",
+      "reason": "нет ответа (таймаут или обрыв соединения)"
+    },
+    {
+      "code": "RU-FPA-01",
+      "name": "Вебинары ФПА РФ",
+      "url": "https://fparf.ru/education/webinars/",
+      "reason": "нет ответа (таймаут или обрыв соединения)"
+    },
+    {
+      "code": "RU-FPA-02",
+      "name": "Обучающие мероприятия ФПА (включая Высшие курсы)",
+      "url": "https://fparf.ru/education/events/",
+      "reason": "нет ответа (таймаут или обрыв соединения)"
+    },
+    {
+      "code": "RU-FPA-03",
+      "name": "Новости ФПА",
+      "url": "https://fparf.ru/news/fpa/",
+      "reason": "нет ответа (таймаут или обрыв соединения)"
+    },
+    {
+      "code": "RU-FPA-07",
+      "name": "ФПА РФ — рубрика «IT и адвокатура»",
+      "url": "https://fparf.ru/rubric/it-i-advokatura/",
+      "reason": "нет ответа (таймаут или обрыв соединения)"
+    },
+    {
+      "code": "SG-LSS-03",
+      "name": "Law Gazette: раздел для членов",
+      "url": "https://lawgazette.com.sg/category/members/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-01",
+      "name": "Центр инноваций ABA: ИИ",
+      "url": "https://www.americanbar.org/groups/centers_commissions/center-for-innovation/artificial-intelligence/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-02",
+      "name": "Центр инноваций ABA: ИИ и юридическое образование",
+      "url": "https://www.americanbar.org/groups/centers_commissions/center-for-innovation/artificial-intelligence/ai-in-legal-education/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-03",
+      "name": "Центр инноваций ABA: вебинары по ИИ (архив)",
+      "url": "https://www.americanbar.org/groups/centers_commissions/center-for-innovation/artificial-intelligence/past-webinars/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-05",
+      "name": "ABA Learning Center (CLE): курсы по ИИ",
+      "url": "https://learningcenter.americanbar.org/courses?courses%5Bquery%5D=artificial+intelligence",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-06",
+      "name": "Legal Technology Resource Center (Law Practice Division)",
+      "url": "https://www.americanbar.org/groups/law_practice/resources/legal-technology-resource-center/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-TX-TBCLE-01",
+      "name": "Календарь мероприятий и вебкастов",
+      "url": "https://www.texasbarcle.com/new/EventsCalendar.asp",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-TX-TBCLE-02",
+      "name": "Список курсов",
+      "url": "https://www.texasbarcle.com/new/courselist.asp",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "PT-OA-01",
+      "name": "Курс «Ответственный ИИ в юридической практике» (Formação OA)",
+      "url": "https://formacao.oa.pt/formacao/ia-responsavel-na-pratica-juridica/",
+      "reason": "HTTP 200, но страница без содержимого (вероятно, защита от автоматических запросов)"
+    }
+  ],
+  "source_proposals": [],
+  "notes": "Инструмент WebFetch в этой сессии недоступен (задание запрещает субагентов); страницы плана (среда, уровень A) загружены запасным способом через curl (fetch_pages.py): 75 из 99 открылись с содержимым (PT-OA-01 отдал страницу проверки браузера вместо содержимого). Статус ПРОВЕРЕНО означает, что страница первоисточника открыта curl в этом запуске. Помимо фрагментов с датами окна, тексты страниц сравнены с загрузками 11.12, 14.12 и 15.12.2026 на предмет новых строк об ИИ; новой оказалась только строка о Рекомендациях ФПА РФ по использованию ИИ на странице рубрики RU-FPA-06 (страница в прошлые дни не открывалась) — это утверждение Совета ФПА РФ 10.12.2026, уже учтённое в таблице событий (RU-FPA-rekomendatsii-ii-utverzhdeny-2026-12), новым событием не внесено. Дания: 15.12.2026 Advokatrådet опубликовал доклад комитета «Advokaten anno 2026» (более 70 рекомендаций по регулированию адвокатуры). Открыты новость, сводка рекомендаций и PDF доклада: по повышению квалификации комитет рекомендует сохранить требование о 54 учебных занятиях (lektioner) обязательного повышения квалификации за 3 года, ввести не менее шести занятий обязательных курсов по профессиональным обязанностям адвоката за 3 года и освободить помощников адвоката (fuldmægtige) от этого требования; ИИ в докладе упоминается только в связи с правилами о владении адвокатскими фирмами, требований об обучении ИИ нет — поэтому событием не внесено. Вне предмета: BRAK 15.12.2026 — критика реформы закона об административной процедуре (VwVfG), допускающей административные акты с помощью ИИ, — не об обучении; страница Barreau du Québec об обязательном курсе по генеративному ИИ (с 01.04.2026) без новых сведений; прочие материалы окна на страницах АП Московской области, NOvA, ČAK, ICAB, Law Society of British Columbia, Suomen Asianajajat не касаются ИИ. ФПА РФ: не ответили вебинары (RU-FPA-01), обучающие мероприятия (RU-FPA-02), новости ФПА (RU-FPA-03), рубрика «IT и адвокатура» (RU-FPA-07), «Адвокатская газета» (RU-AG-01), а также страницы АП Краснодарского края (RU-APKK-01) и АП Ростовской области (RU-APRO-01). Поиск: 10 запросов WebSearch (режим standard) на русском (2), немецком, французском, чешском, шведском, финском, английском, корейском и иврите; итальянский, испанский, португальский, польский, нидерландский, норвежский, датский и японский в этом запуске не запрашивались. Материалов, датированных в окне 15–16.12.2026, поиск не дал."
+}
