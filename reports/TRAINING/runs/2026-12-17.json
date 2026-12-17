@@ -1,0 +1,136 @@
+{
+  "run_date": "2026-12-17",
+  "window_from": "16.12.2026",
+  "fetch_mode": "страницы",
+  "events": [],
+  "unreachable": [
+    {
+      "code": "AU-LIV-01",
+      "name": "Хаб по ИИ (ресурсы и видео CPD on Demand)",
+      "url": "https://www.liv.asn.au/aihub",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "AU-LIV-03",
+      "name": "Видеокурс CPD: генеративный ИИ и цифровая грамотность",
+      "url": "https://www.liv.asn.au/itemdetail?iProductCode=CPDVID000180",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "BE-AVB-01",
+      "name": "Academy AVOCATS.BE — «Nos formations»",
+      "url": "https://academy.avocats.be/formations",
+      "reason": "нет ответа (таймаут или обрыв соединения)"
+    },
+    {
+      "code": "FR-PAR-01",
+      "name": "Академия ИИ Парижской коллегии адвокатов",
+      "url": "https://www.avocatparis.org/le-barreau-de-paris-lance-son-academie-ia-pour-former-les-avocats-une-intelligence-artificielle",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "FR-SKL-01",
+      "name": "Платформа Skilia (курс ИИ для адвокатов)",
+      "url": "https://formation.lefebvre-dalloz.fr/skilia",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "GB-LS-03",
+      "name": "Мероприятия секции Risk and Compliance",
+      "url": "https://communities.lawsociety.org.uk/risk-and-compliance/events",
+      "reason": "HTTP 405 — сайт отклоняет автоматический запрос"
+    },
+    {
+      "code": "IL-IBA-02",
+      "name": "Повышение квалификации 2023 (онлайн-семинары)",
+      "url": "https://www.israelbar.org.il/magazine/online_seminars_2023/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "RU-AG-01",
+      "name": "«Адвокатская газета» — Объявления / События",
+      "url": "https://www.advgazeta.ru/obiavleniya/sobytiya/",
+      "reason": "нет ответа (таймаут или обрыв соединения)"
+    },
+    {
+      "code": "RU-APRO-01",
+      "name": "АП Ростовской области — новости палаты",
+      "url": "https://apro.fparf.ru/news/chamber/",
+      "reason": "нет ответа (таймаут или обрыв соединения)"
+    },
+    {
+      "code": "RU-FPA-01",
+      "name": "Вебинары ФПА РФ",
+      "url": "https://fparf.ru/education/webinars/",
+      "reason": "нет ответа (таймаут или обрыв соединения)"
+    },
+    {
+      "code": "RU-FPA-02",
+      "name": "Обучающие мероприятия ФПА (включая Высшие курсы)",
+      "url": "https://fparf.ru/education/events/",
+      "reason": "нет ответа (таймаут или обрыв соединения)"
+    },
+    {
+      "code": "RU-FPA-03",
+      "name": "Новости ФПА",
+      "url": "https://fparf.ru/news/fpa/",
+      "reason": "нет ответа (таймаут или обрыв соединения)"
+    },
+    {
+      "code": "RU-FPA-06",
+      "name": "ФПА РФ — рубрика «Искусственный интеллект»",
+      "url": "https://fparf.ru/rubric/iskusstvennyy-intellekt/",
+      "reason": "нет ответа (таймаут или обрыв соединения)"
+    },
+    {
+      "code": "SG-LSS-03",
+      "name": "Law Gazette: раздел для членов",
+      "url": "https://lawgazette.com.sg/category/members/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-01",
+      "name": "Центр инноваций ABA: ИИ",
+      "url": "https://www.americanbar.org/groups/centers_commissions/center-for-innovation/artificial-intelligence/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-02",
+      "name": "Центр инноваций ABA: ИИ и юридическое образование",
+      "url": "https://www.americanbar.org/groups/centers_commissions/center-for-innovation/artificial-intelligence/ai-in-legal-education/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-03",
+      "name": "Центр инноваций ABA: вебинары по ИИ (архив)",
+      "url": "https://www.americanbar.org/groups/centers_commissions/center-for-innovation/artificial-intelligence/past-webinars/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-05",
+      "name": "ABA Learning Center (CLE): курсы по ИИ",
+      "url": "https://learningcenter.americanbar.org/courses?courses%5Bquery%5D=artificial+intelligence",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-06",
+      "name": "Legal Technology Resource Center (Law Practice Division)",
+      "url": "https://www.americanbar.org/groups/law_practice/resources/legal-technology-resource-center/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-TX-TBCLE-01",
+      "name": "Календарь мероприятий и вебкастов",
+      "url": "https://www.texasbarcle.com/new/EventsCalendar.asp",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-TX-TBCLE-02",
+      "name": "Список курсов",
+      "url": "https://www.texasbarcle.com/new/courselist.asp",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    }
+  ],
+  "source_proposals": [],
+  "notes": "Инструмент WebFetch в этой сессии недоступен (задание запрещает субагентов); страницы плана (четверг, уровень A) загружены запасным способом через curl (fetch_pages.py): 78 из 99 открылись с содержимым. Статус ПРОВЕРЕНО означает, что страница первоисточника открыта curl в этом запуске. Помимо фрагментов с датами окна, тексты страниц сравнены с загрузками 11.12, 14.12, 15.12 и 16.12.2026 на предмет новых строк об ИИ. ФПА РФ: в рубрике «IT и адвокатура» (RU-FPA-07) 16.12.2026 появилась публикация «Использование новых технологий не должно ухудшать положение доверителя» с подзаголовком «СМИ: ФПА РФ подготовила рекомендации по использованию ИИ» — судя по заголовку, материал о публикациях СМИ об утверждённых Советом ФПА РФ 10.12.2026 Рекомендациях по использованию ИИ; это событие уже учтено в таблице (RU-FPA-rekomendatsii-ii-utverzhdeny-2026-12); сама публикация дважды не открылась (таймаут), поэтому новых сведений из неё нет и событием она не внесена. Law Society of England and Wales: страница «AI and lawtech: government policy and regulation» обновлена 16.12.2026 (открыта); новых материалов в окне на ней нет — самый поздний раздел касается ответа Law Society на консультацию о AI Growth Lab (январь 2026); не об обучении. Прочие материалы окна на страницах АП Московской области, OVB, ČAK, CNB, Ordine degli Avvocati di Milano, ICAB, Advokatsamfundet и Ministry of Law Singapore не касаются ИИ. ФПА РФ: не ответили вебинары (RU-FPA-01), обучающие мероприятия (RU-FPA-02), новости ФПА (RU-FPA-03), рубрика «Искусственный интеллект» (RU-FPA-06), «Адвокатская газета» (RU-AG-01) и АП Ростовской области (RU-APRO-01). Поиск: 10 запросов WebSearch (режим standard) на русском (2), итальянском, испанском, португальском, польском, нидерландском, датском, японском и английском; немецкий, французский, чешский, шведский, норвежский, финский, корейский и иврит в этом запуске не запрашивались. Материалов, датированных в окне 16–17.12.2026, поиск не дал."
+}
