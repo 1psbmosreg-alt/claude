@@ -1,0 +1,72 @@
+{
+  "agent_code": "NA",
+  "period": { "start": "2026-12-10", "end": "2026-12-17" },
+  "generated_at": "2026-12-17",
+  "coverage_note": "Проверено: запросов 64 (США — 28, Канада — 28, включая 5 французских), поисков по доменам 8 (обязательный перечень шага 1 и сайты судов провинций), вызовов Legal Data Hunter 3 (поиски по US и CA за декабрь 2026 г. — релевантных решений нет). Базы AI Hallucination Cases (США, Канада) и courtready.ca (обновлена 16.12.2026) открыты. Недоступно: nycourts.gov, canlii.org, courtlistener.com (403). Исключено: решения 04–09.12.2026, впервые появившиеся в базе после прошлого отчёта, но вне периода — Trax International v. United States (Fed. Cl., 08.12; отказ в санкциях к юристам правительства за недостоверные сведения об использовании ИИ при оценке заявок), Flickinger v. VA (6th Cir., 07.12, неопубликованное; предупреждение адвокату), In re FTX (S.D. Fla., 07.12, приказ о показании причин), Forman v. Matzkin (Ky. Ct. App., 04.12), United States v. Harris (D. Nev., 04.12), Wick v. Devonshire (Wis. Ct. App., 09.12), Smith v. Pettyjohn (Fla. 3d DCA, 09.12); руководство Верховного суда Нью-Мексико об ИИ (приказ S-1-AO-2026-00030, принято 04.12, объявлено 07.12) — вне периода, прежними запусками не найдено; Ngouloubi Issone c. L'Oréal Canada (2026 QCTAT 4912, 09.12) — текст недоступен; заключение ACJE Нью-Йорка 26-133 — дата не подтверждена. Новых событий нет: FRE 707/901(c), FRCP 11, AI Task Force, Nippon Life v. OpenAI, мнение Florida Bar 27-1, Федеральный суд Канады, CJC, LSO, LSBC, FLSC, Barreau du Québec, суды Квебека. Чужая зона: практические указания судов Австралии и Ирландии.",
+  "items": [
+    {
+      "item_id": "NA-20261217-001",
+      "jurisdiction": "US",
+      "jurisdiction_name_ru": "США — Пуэрто-Рико",
+      "issuer_original": "United States District Court for the District of Puerto Rico",
+      "issuer_ru": "Федеральный окружной суд округа Пуэрто-Рико",
+      "issuer_type": "суд",
+      "category": "санкции_за_ошибки_ИИ",
+      "doc_type": "судебное_решение",
+      "status": "решение_вынесено",
+      "date_published": "2026-12-11",
+      "date_effective": null,
+      "title_original": "Puerto Rico Soccer League NFP, Corp., et al. v. Federación Puertorriqueña de Futbol, et al.: Opinion and Order",
+      "title_ru": "Puerto Rico Soccer League NFP, Corp. и др. против Федерации футбола Пуэрто-Рико и др.: мнение и приказ",
+      "identifier": "No. 3:23-cv-01203 (D.P.R.)",
+      "summary_ru": "Судья Р. Ариас-Маршуах прекратил с преюдицией весь антимонопольный иск лиги к FIFA и другим ответчикам и отозвал допуск pro hac vice у адвоката истцов. В марте 2025 г. истцы подали четыре документа с 55 выдуманными ссылками; в сентябре 2025 г. суд обязал их адвокатов возместить ответчикам 24 492,10 долл., но санкции более года не оплачены. Суд указал, что использование выдуманных ссылок само по себе является самостоятельным основанием для прекращения дела как крайнее нарушение, а в совокупности с неуплатой санкций и нарушениями при раскрытии доказательств делает прекращение необходимым (Fed. R. Civ. P. 37(a)(4) и собственные полномочия суда). Отдельным приказом того же дня с адвокатов взыскано ещё 15 581,30 долл. расходов FIFA по спору о раскрытии доказательств.",
+      "key_rule_ru": "Выдуманные ссылки и неисполнение связанных с ними санкций могут повлечь прекращение иска с преюдицией и лишение адвоката допуска к делу.",
+      "quote_original": "The use of fabricated citations constitutes independent grounds for dismissal as extreme misconduct.",
+      "ru_relevance": "Аргумент о том, что недостоверные ссылки в процессуальных документах — грубое нарушение добросовестности, последствия которого несёт и доверитель (утрата иска); пример для внутренних правил бюро о проверке ссылок и своевременном исполнении процессуальных санкций.",
+      "significance": 3,
+      "significance_reason": "Решение суда первой инстанции с мерой сверх рядовой: прекращение иска с преюдицией и отзыв допуска pro hac vice с признанием выдуманных ссылок самостоятельным основанием для прекращения.",
+      "source_url": "https://www.govinfo.gov/content/pkg/USCOURTS-prd-3_23-cv-01203/pdf/USCOURTS-prd-3_23-cv-01203-14.pdf",
+      "source_language": "en",
+      "secondary_urls": [
+        "https://www.govinfo.gov/content/pkg/USCOURTS-prd-3_23-cv-01203/pdf/USCOURTS-prd-3_23-cv-01203-13.pdf",
+        "https://news.bloomberglaw.com/litigation/fifa-antitrust-suit-tossed-over-ai-citations-related-sanctions",
+        "https://www.pymnts.com/cpi-posts/fifa-antitrust-case-dismissed-after-lawyers-fail-to-pay-ai-related-sanctions/"
+      ],
+      "verification": "первоисточник",
+      "follow_up": "Возможная апелляция в Первый округ; возможные дисциплинарные последствия для адвокатов истцов.",
+      "tags": ["US-PR", "выдуманные_ссылки", "прекращение_иска", "pro_hac_vice"]
+    },
+    {
+      "item_id": "NA-20261217-002",
+      "jurisdiction": "US",
+      "jurisdiction_name_ru": "США (суды разных уровней)",
+      "issuer_original": "U.S. federal and state courts",
+      "issuer_ru": "суды США",
+      "issuer_type": "суд",
+      "category": "санкции_за_ошибки_ИИ",
+      "doc_type": "иное",
+      "status": "решение_вынесено",
+      "date_published": "2026-12-15",
+      "date_effective": null,
+      "title_original": "Sanctions for AI-fabricated citations: decisions of 2026-12-10 – 2026-12-15",
+      "title_ru": "Санкции за выдуманные ИИ ссылки: сводка решений за 10.12.2026 – 15.12.2026",
+      "identifier": null,
+      "summary_ru": "Новых подтверждённых решений с прошлого отчёта: 4, все — против сторон без адвоката. Примеры: Albert v. Albert, No. 61362-0-II (Wash. Ct. App., Div. II, 15.12.2026, неопубликованное) — апелляция прекращена как необоснованная, штраф 250 долл. по RAP 18.9(a) за ссылки на несуществующие дела и искажённые цитаты; Biglow v. Wilkerson, No. 25-1276-EFM-BGS (D. Kan., 15.12.2026) — истцу сделано предупреждение и на основании Standing Order 26-01 предписано прилагать ко всем последующим документам заявление под присягой о степени использования ИИ и об использованном инструменте; Boring v. Eggleston, No. 3:26-cv-169 (N.D. Miss., 14.12.2026) — магистрат-судья рекомендовал обязать истицу показать причины, по которым её не следует подвергнуть санкциям за выдуманные цитаты. Также учтено Escamilla v. Scott, No. 05-25-00735-CV (Tex. App.—Dallas, 10.12.2026) — довод, основанный на несуществующем деле, отклонён, суд отметил, что ссылка опровергает приложенную стороной декларацию об использовании ИИ.",
+      "key_rule_ru": "Суды продолжают применять к сторонам без адвоката штрафы, предупреждения и обязанность раскрывать использование ИИ под присягой.",
+      "quote_original": null,
+      "ru_relevance": "Подтверждение тенденции: проверка ссылок обязательна независимо от наличия представителя; пример меры — обязанность раскрывать использование ИИ в последующих документах.",
+      "significance": 2,
+      "significance_reason": "Сводная запись о рядовых решениях первой инстанции и промежуточных апелляционных судов штатов.",
+      "source_url": "https://www.damiencharlotin.com/documents/3613/Albert_v._Albert_USA_15-12-2026.pdf",
+      "source_language": "en",
+      "secondary_urls": [
+        "https://www.damiencharlotin.com/documents/3607/Biglow_v._Wilkerson_USA_15-12-2026.pdf",
+        "https://www.damiencharlotin.com/documents/3616/Boring_v._Eggleston_USA_14-12-2026.pdf",
+        "https://www.damiencharlotin.com/documents/3612/Escamilla_v._Scott_USA_10-12-2026.pdf"
+      ],
+      "verification": "первоисточник",
+      "follow_up": null,
+      "tags": ["US-WA", "US-KS", "US-MS", "US-TX", "сводная_запись"]
+    }
+  ]
+}
