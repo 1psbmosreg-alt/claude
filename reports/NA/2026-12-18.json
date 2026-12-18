@@ -1,0 +1,69 @@
+{
+  "agent_code": "NA",
+  "period": { "start": "2026-12-11", "end": "2026-12-18" },
+  "generated_at": "2026-12-18",
+  "coverage_note": "Проверено: запросов 51 (США — 25, Канада — 26, включая 8 французских), поисков по доменам 8 (обязательный перечень шага 1 и сайты судов провинций), вызовов Legal Data Hunter 3 (поиски по US и CA за период — релевантных решений нет). Базы AI Hallucination Cases (США, Канада) и courtready.ca (обновлена 17.12.2026) открыты; новых подтверждённых рядовых решений нет, сводные записи не созданы. Недоступно: vitallaw.com (403). Исключено: ADMI Inc. v. Authentic Brands Group (S.D.N.Y., 14.12.2026) — отказ в отводе судьи, мера за выдуманные ссылки не применена; standing order судьи Розенстенгель (S.D. Ill.) о запрете ИИ в устных выступлениях — опубликован до периода; извинение Sullivan & Cromwell — событие апреля 2026 г.; итоги заседания Florida Bar 10–11.12.2026 по проекту мнения 27-1 не опубликованы. Новых событий нет: FRE 707/901(c), FRCP 11 (26-CV-21), AI Task Force федеральных судов, Nippon Life v. OpenAI, Федеральный суд Канады, LSO, LSBC, FLSC, Barreau du Québec, суды Квебека. Чужая зона: руководящие указания CEPEJ (Совет Европы) о доказательствах, созданных ИИ; материалы Civil Justice Council (Англия и Уэльс) и судов Ирландии и Австралии.",
+  "items": [
+    {
+      "item_id": "NA-20261218-001",
+      "jurisdiction": "US",
+      "jurisdiction_name_ru": "США — Аризона",
+      "issuer_original": "United States District Court for the District of Arizona (Senior Judge G. Murray Snow)",
+      "issuer_ru": "Федеральный окружной суд округа Аризона (старший судья Дж. Мюррей Сноу)",
+      "issuer_type": "суд",
+      "category": "санкции_за_ошибки_ИИ",
+      "doc_type": "судебное_решение",
+      "status": "решение_вынесено",
+      "date_published": "2026-12-11",
+      "date_effective": null,
+      "title_original": "Chelsea Montes v. Suns Legacy Partners LLC, Order (Doc. 120)",
+      "title_ru": "Челси Монтес против Suns Legacy Partners LLC, приказ о взыскании расходов на юристов (Doc. 120)",
+      "identifier": "No. CV-25-01295-PHX-GMS (D. Ariz.)",
+      "summary_ru": "11.12.2026 суд определил размер санкции по Rule 11, наложенной приказом от 31.03.2026: двое адвокатов истицы и обе их фирмы (IBF Law Group, PLLC и The Law Office of Cortney Walters) солидарно возмещают ответчику (клубу НБА Phoenix Suns) $53 462,88 расходов на юристов, понесённых на выявление не менее 18 выдуманных ссылок и цитат в четырёх документах и на ходатайство о санкциях. Ответчик просил $144 930,18; суд пересчитал сумму по ставкам рынка Финикса и снизил её на 15% за работу, не связанную с выдуманными ссылками. О приказе сообщил ABA Journal 15.12.2026.",
+      "key_rule_ru": "Расходы противной стороны на выявление выдуманных ссылок взыскиваются по Rule 11 солидарно с адвокатов и их фирм, но только в разумном размере по местным рыночным ставкам.",
+      "quote_original": "Ms. Wright, Ms. Walters, IBF Law Group, PLLC, and The Law Office of Cortney Walters are jointly liable to pay Defendant’s reasonable attorneys’ fees of $53,462.88.",
+      "ru_relevance": "Довод о том, что вред от непроверенных ссылок ИИ выражается в возмещаемых расходах оппонента и ложится не только на юриста, но и на фирму; модель для внутренних правил бюро: ответственность за проверку ссылок несёт организация в целом. Прямой применимости в РФ нет.",
+      "significance": 3,
+      "significance_reason": "Решение суда первой инстанции с мерой сверх рядовой: солидарное взыскание более $10 000 с адвокатов и двух юридических фирм.",
+      "source_url": "https://www.govinfo.gov/content/pkg/USCOURTS-azd-2_25-cv-01295/pdf/USCOURTS-azd-2_25-cv-01295-2.pdf",
+      "source_language": "en",
+      "secondary_urls": [
+        "https://www.abajournal.com/news/article/judge-orders-attorneys-to-pay-53k-for-fake-citations-in-phoenix-suns-case",
+        "https://www.govinfo.gov/content/pkg/USCOURTS-azd-2_25-cv-01295/pdf/USCOURTS-azd-2_25-cv-01295-0.pdf"
+      ],
+      "verification": "первоисточник",
+      "follow_up": "Следить за возможным обжалованием и за дисциплинарным производством в State Bar of Arizona.",
+      "tags": ["US-AZ", "выдуманные_ссылки", "санкции_к_фирме", "Rule_11", "возмещение_расходов"]
+    },
+    {
+      "item_id": "NA-20261218-002",
+      "jurisdiction": "CA",
+      "jurisdiction_name_ru": "Канада — Британская Колумбия",
+      "issuer_original": "Court of Appeal, Supreme Court and Provincial Court of British Columbia",
+      "issuer_ru": "Апелляционный суд, Верховный суд и Провинциальный суд Британской Колумбии",
+      "issuer_type": "суд",
+      "category": "ИИ_в_работе_судов",
+      "doc_type": "пресс_релиз",
+      "status": "принят",
+      "date_published": "2026-12-17",
+      "date_effective": null,
+      "title_original": "Updated Guidelines for the Use of Artificial Intelligence in Canadian Courts",
+      "title_ru": "Обновлённое руководство по использованию искусственного интеллекта в судах Канады (объявление судов Британской Колумбии)",
+      "identifier": null,
+      "summary_ru": "17.12.2026 три суда Британской Колумбии объявили, что поддерживают второе издание руководства Канадского совета судей об использовании ИИ в судах (опубликовано 20.10.2026). Суды признают, что риски ИИ принципиально отличаются от прежних технологий, и называют три шага внедрения: изучение допустимых способов использования проверенных инструментов, обучение ответственному использованию ИИ и взаимодействие с участниками процесса и обществом. Документ касается работы судов и судей, а не участников процесса.",
+      "key_rule_ru": "Суды Британской Колумбии принимают руководство Канадского совета судей как основу использования ИИ судьями и аппаратом судов.",
+      "quote_original": "The Court of Appeal, Supreme Court and Provincial Court of British Columbia endorse",
+      "ru_relevance": "Индикатор направления регулирования: судебная власть принимает единые рамки использования ИИ судьями, не возлагая новых обязанностей на юристов. Модель для обсуждения в РФ правил использования ИИ в судах. Прямой применимости нет.",
+      "significance": 2,
+      "significance_reason": "Объявление судов провинции о поддержке рекомендательного национального руководства для судей; новых обязательных правил для участников процесса нет.",
+      "source_url": "https://www.bccourts.ca/supreme_court/",
+      "source_language": "en",
+      "secondary_urls": [
+        "https://cjc-ccm.ca/sites/default/files/documents/2026/Guidelines%20for%20the%20Use%20of%20AI%20in%20Canadian%20Courts%20%28Second%20Edition%2C%202026%29_Final.pdf"
+      ],
+      "verification": "первоисточник",
+      "follow_up": "Следить за практическими указаниями судов Британской Колумбии об использовании ИИ, принятыми во исполнение руководства.",
+      "tags": ["CA-BC", "руководство_для_судей", "Канадский_совет_судей"]
+    }
+  ]
+}
