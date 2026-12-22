@@ -1,0 +1,131 @@
+{
+  "run_date": "2026-12-22",
+  "window_from": "21.12.2026",
+  "fetch_mode": "страницы",
+  "events": [
+    {
+      "event_id": "SE-ADV-digital-bevisning-ai-kurs-2027-04",
+      "date_event": "2027-04-21",
+      "group": "III",
+      "country": "Швеция",
+      "org": "Advokatsamfundet (Advokatakademien)",
+      "type": "курс_ИИ",
+      "summary": "В каталоге Advokatakademien (Sveriges advokatsamfund) появился новый курс «Digital bevisning och AI – 2027» с пометкой «NYHET!» (в копии каталога от 21.12.2026 его не было): однодневные занятия 21 апреля и 17 ноября, 09:15–16:45, по 6 учебных часов, в помещении Advokatsamfundet в Стокгольме; плата 8 800 шведских крон без НДС; адресован адвокатам и помощникам адвокатов (biträdande jurister), желающим углубить знания о цифровых доказательствах и ИИ. Описание программы пока не опубликовано («Mer information kommer inom kort»); по окончании выдаётся свидетельство о прохождении курса.",
+      "level": "М3",
+      "impact": "Курс органа адвокатуры на стыке доказательственного права и ИИ — ориентир для специализации М3 (работа с цифровыми доказательствами); содержание программы ещё не раскрыто, поэтому сравнивать его с нашими модулями пока не с чем.",
+      "verification": "ПРОВЕРЕНО",
+      "url": "https://advokatakademien.advokatsamfundet.se/kursutbud-och-anmalan/aktuella-kurser/digital-bevisning-och-ai---2027/",
+      "change": "новое",
+      "importance": 2
+    },
+    {
+      "event_id": "PL-KIRP-ke-webinar-ai-justice-2-2027-01",
+      "date_event": "2026-12-21",
+      "group": "I",
+      "country": "Польша",
+      "org": "KIRP",
+      "type": "иное",
+      "summary": "21.12.2026 Krajowa Izba Radców Prawnych пригласила радцев правных и аппликантов радцовских на второй вебинар цикла Европейской комиссии об использовании ИИ в правосудии: 27.01.2027, 10:00–13:15, онлайн, на английском языке. Тема — применение работниками судов языковых инструментов на основе ИИ для транскрипции, письменного и устного перевода; цель цикла — обмен опытом и практиками между представителями юридических профессий. Регистрация — на сайте Европейской комиссии.",
+      "level": "М4",
+      "impact": "Как и ранее учтённые приглашения NRA на европейские конференции, это материал для экспертного уровня М4 (ИИ в работе судов). Само мероприятие — не курс для адвокатов, и адресовано оно радцам правным.",
+      "verification": "ПРОВЕРЕНО",
+      "url": "https://kirp.pl/sztuczna-inteligencja-w-wymiarze-sprawiedliwosci-zaproszenie-na-webinar-komisji-europejskiej/",
+      "change": "новое",
+      "importance": 1
+    }
+  ],
+  "unreachable": [
+    {
+      "code": "AU-LIV-01",
+      "name": "Хаб по ИИ (ресурсы и видео CPD on Demand)",
+      "url": "https://www.liv.asn.au/aihub",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "AU-LIV-03",
+      "name": "Видеокурс CPD: генеративный ИИ и цифровая грамотность",
+      "url": "https://www.liv.asn.au/itemdetail?iProductCode=CPDVID000180",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "BE-AVB-01",
+      "name": "Academy AVOCATS.BE — «Nos formations»",
+      "url": "https://academy.avocats.be/formations",
+      "reason": "нет ответа (таймаут или обрыв соединения)"
+    },
+    {
+      "code": "FR-PAR-01",
+      "name": "Академия ИИ Парижской коллегии адвокатов",
+      "url": "https://www.avocatparis.org/le-barreau-de-paris-lance-son-academie-ia-pour-former-les-avocats-une-intelligence-artificielle",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "FR-SKL-01",
+      "name": "Платформа Skilia (курс ИИ для адвокатов)",
+      "url": "https://formation.lefebvre-dalloz.fr/skilia",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "GB-LS-03",
+      "name": "Мероприятия секции Risk and Compliance",
+      "url": "https://communities.lawsociety.org.uk/risk-and-compliance/events",
+      "reason": "HTTP 405 — сайт отклоняет автоматический запрос"
+    },
+    {
+      "code": "IL-IBA-02",
+      "name": "Повышение квалификации 2023 (онлайн-семинары)",
+      "url": "https://www.israelbar.org.il/magazine/online_seminars_2023/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "SG-LSS-03",
+      "name": "Law Gazette: раздел для членов",
+      "url": "https://lawgazette.com.sg/category/members/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-01",
+      "name": "Центр инноваций ABA: ИИ",
+      "url": "https://www.americanbar.org/groups/centers_commissions/center-for-innovation/artificial-intelligence/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-02",
+      "name": "Центр инноваций ABA: ИИ и юридическое образование",
+      "url": "https://www.americanbar.org/groups/centers_commissions/center-for-innovation/artificial-intelligence/ai-in-legal-education/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-03",
+      "name": "Центр инноваций ABA: вебинары по ИИ (архив)",
+      "url": "https://www.americanbar.org/groups/centers_commissions/center-for-innovation/artificial-intelligence/past-webinars/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-05",
+      "name": "ABA Learning Center (CLE): курсы по ИИ",
+      "url": "https://learningcenter.americanbar.org/courses?courses%5Bquery%5D=artificial+intelligence",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-06",
+      "name": "Legal Technology Resource Center (Law Practice Division)",
+      "url": "https://www.americanbar.org/groups/law_practice/resources/legal-technology-resource-center/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-TX-TBCLE-01",
+      "name": "Календарь мероприятий и вебкастов",
+      "url": "https://www.texasbarcle.com/new/EventsCalendar.asp",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-TX-TBCLE-02",
+      "name": "Список курсов",
+      "url": "https://www.texasbarcle.com/new/courselist.asp",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    }
+  ],
+  "source_proposals": [],
+  "notes": "WebFetch в этой сессии недоступен; страницы плана открыты запасной загрузкой через curl (fetch_pages.py): из 99 запланированных открылись 84, 15 недоступны (см. раздел недоступных). RU-FPA-02 (fparf.ru, мероприятия) не ответил при первом запросе и открылся после одного повтора; по сравнению с копией от 21.12.2026 страница не изменилась. Ложные срабатывания сравнения: GB-LS-01 (изменилась только дата печати страницы), FR-CNB-08 (изменились счётчики рубрик). Не включено, так как не относится к предмету: АП Республики Башкортостан 21.12.2026 провела семинар-совещание о работе в ФГИС «Правовая помощь» и КИС АР — это цифровизация, ИИ не упоминается. Не включено, так как вне окна или уже учтено: материалы «Адвокатской газеты» о заседании Совета ФПА РФ 10.12.2026 (публикация 15.12.2026; Рекомендации ФПА по ИИ уже учтены) и о ростовской конференции «Адвокатура и искусственный интеллект» 17.09.2026. Поиск: 10 запросов (немецкий, французский, чешский, шведский, норвежский, финский, корейский, иврит, английский, русский) новых материалов, датированных в окне, не дал. В выдаче упомянуты январские ателье Académie IA Barreau de Paris (06 и 21 января), но дата публикации не видна, а страница FR-PAR-01 возвращает HTTP 403 — не включено. Год курса SE-ADV (2027) взят из названия курса на странице; сами даты указаны там без года."
+}
