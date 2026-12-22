@@ -1,0 +1,126 @@
+{
+  "agent_code": "NA",
+  "period": {
+    "start": "2026-12-15",
+    "end": "2026-12-22"
+  },
+  "generated_at": "2026-12-22",
+  "coverage_note": "ОХВАТ НЕПОЛНЫЙ: дневной лимит бесплатного тарифа Legal Data Hunter исчерпан после поиска по США; решения Канады через него не проверены (повтор после объявленного времени сброса тоже отклонён). Проверено: запросов 65 (США — 33, Канада — 32, включая 12 французских), поисков по доменам 8, вызовов Legal Data Hunter 4 (3 отклонены). Базы AI Hallucination Cases (обновлена 21.12.2026) и courtready.ca (20.12.2026) открыты; новых решений Канады в просмотренной части нет. Недоступно: nycourts.gov (403), midpage.ai (429), текст на courtlistener.com. Исключено: NSK Equities v. Dulyn Group (N.Y. Sup. Ct., 10.12.2026; санкция адвокату) — полный текст не открыт; заключение консультативного комитета по судейской этике Нью-Йорка о резюме стенограмм с ИИ — первоисточник не открыт, вне периода; руководство Нью-Мексико и правила Айовы для судей — вне периода; Clio Bench — продукт вендора; исследование об ИИ в решениях федеральных судов — без ссылки органа. Новых событий не найдено: FRE 707/901(c), FRCP 11, AI Task Force, Nippon Life v. OpenAI, поправки State Bar of California, Федеральный суд Канады, CJC, LSO, LSBC, FLSC, Barreau du Québec, суды Квебека. Чужая зона: Федеральный суд Австралии (GPN-AI), Law Society of England and Wales, ЕСПЧ (отстранение адвоката из Румынии).",
+  "items": [
+    {
+      "item_id": "NA-20261222-001",
+      "jurisdiction": "US",
+      "jurisdiction_name_ru": "США — Флорида",
+      "issuer_original": "The Florida Bar, Board Review Committee on Professional Ethics",
+      "issuer_ru": "Коллегия адвокатов Флориды (The Florida Bar), Комитет Совета управляющих по профессиональной этике",
+      "issuer_type": "регулятор_профессии",
+      "category": "этика",
+      "doc_type": "этическое_мнение",
+      "status": "консультация",
+      "date_published": "2026-12-17",
+      "date_effective": null,
+      "title_original": "Proposed Advisory Opinion 27-1 Regarding Artificial Intelligence Tools",
+      "title_ru": "Проект консультативного мнения 27-1 об инструментах искусственного интеллекта",
+      "identifier": "Proposed Advisory Opinion 27-1",
+      "summary_ru": "17.12.2026 комитет официально опубликовал проект этического мнения 27-1 для комментариев членов коллегии (30 дней с даты уведомления); ранее, 03.12.2026, сообщалось лишь о подготовке текста к заседанию. Проект запрещает поручать агентному ИИ самостоятельно проводить допросы (depositions), вести переговоры по требованиям и подписывать документы. Юрист обязан определить пределы действий и доступа программы, одобрять любое её действие вовне фирмы и вести запись её действий, а также проверять созданные ИИ исследования и резюме. Отдельно описано, когда ИИ следует обсуждать с клиентом, включая риск раскрытия его собственной переписки с ИИ-сервисами. Проект развивает Ethics Opinion 24-1 и пока не принят.",
+      "key_rule_ru": "Юрист вправе использовать ИИ-инструменты, но обязан сам принимать все существенные решения по делу и не может передавать ИИ функции, требующие профессионального суждения.",
+      "quote_original": "A lawyer may use AI tools but must independently make all substantive decisions in the representation and may not delegate to an AI program any function that requires the lawyer’s professional judgment",
+      "ru_relevance": "Готовая модель для внутренних правил бюро об агентном ИИ: ограничение доступа, одобрение внешних действий, журнал действий программы, предупреждение клиента о рисках ввода сведений в ИИ-сервисы. В РФ не обязательна.",
+      "significance": 3,
+      "significance_reason": "Проект этического мнения регулятора профессии штата, вынесенный на обсуждение.",
+      "source_url": "https://www-media.floridabar.org/uploads/2026/12/AI-PAO-27-1-December-2026-Bar-news-issue-notice-1.pdf",
+      "source_language": "en",
+      "secondary_urls": [
+        "https://www.floridabar.org/the-florida-bar-news/proposed-advisory-opinion-27-1-regarding-artificial-intelligence-tools/",
+        "https://www.floridabar.org/the-florida-bar-news/proposed-ethics-opinion-tackles-ais-growing-autonomy/",
+        "https://www.floridabar.org/the-florida-bar-news/full-agenda-awaits-board-of-governors-at-december-11-meeting/"
+      ],
+      "verification": "первоисточник",
+      "follow_up": "Окончание приёма комментариев (30 дней с даты уведомления); рассмотрение комментариев комитетом 21 января 2027 г. (в тексте уведомления год указан как 2026).",
+      "tags": [
+        "US-FL",
+        "агентный_ИИ",
+        "конфиденциальность",
+        "надзор_юриста",
+        "консультация"
+      ]
+    },
+    {
+      "item_id": "NA-20261222-002",
+      "jurisdiction": "US",
+      "jurisdiction_name_ru": "США — Пенсильвания",
+      "issuer_original": "Superior Court of Pennsylvania",
+      "issuer_ru": "Апелляционный суд Пенсильвании (Superior Court)",
+      "issuer_type": "суд",
+      "category": "санкции_за_ошибки_ИИ",
+      "doc_type": "судебное_решение",
+      "status": "решение_вынесено",
+      "date_published": "2026-12-16",
+      "date_effective": null,
+      "title_original": "Andre W. McLendon v. Christopher McLendon",
+      "title_ru": "Андре У. Маклендон против Кристофера Маклендона",
+      "identifier": "No. 3042 EDA 2025 (Pa. Super. Ct.)",
+      "summary_ru": "В публикуемом решении (2026 PA Super 278) промежуточный апелляционный суд штата оставил в силе решение по спору о праве на недвижимость. В примечании 3 суд указал, что апеллянт сослался на несуществующее дело, и заключил, что оно, предположительно, получено его адвокатом с помощью генеративного ИИ. Суд напомнил адвокату об обязанности ссылаться на относимые источники (Pa.R.A.P. 2119(a)) и тщательно проверять тексты, подготовленные с ИИ. Штраф или иная мера за ссылку не назначены.",
+      "key_rule_ru": "Документы, подготовленные с генеративным ИИ, допустимы только после тщательной проверки: ИИ часто создаёт несуществующие дела и утверждения.",
+      "quote_original": null,
+      "ru_relevance": "Аргумент о стандарте профессиональной осмотрительности: проверка каждой ссылки остаётся обязанностью адвоката, даже если суд ограничился напоминанием.",
+      "significance": 2,
+      "significance_reason": "Опубликованное решение промежуточного апелляционного суда штата, но без нового подхода и без санкции.",
+      "source_url": "https://www.damiencharlotin.com/documents/3648/Andre_McLendon_v._Christopher_McLendon_USA_16-12-2026.pdf",
+      "source_language": "en",
+      "secondary_urls": [
+        "https://www.leagle.com/decision/inpaco20261216847"
+      ],
+      "verification": "первоисточник",
+      "follow_up": null,
+      "tags": [
+        "US-PA",
+        "выдуманные_ссылки",
+        "предупреждение_адвокату"
+      ]
+    },
+    {
+      "item_id": "NA-20261222-003",
+      "jurisdiction": "US",
+      "jurisdiction_name_ru": "США (суды разных уровней)",
+      "issuer_original": "U.S. federal and state courts",
+      "issuer_ru": "суды США",
+      "issuer_type": "суд",
+      "category": "санкции_за_ошибки_ИИ",
+      "doc_type": "иное",
+      "status": "решение_вынесено",
+      "date_published": "2026-12-18",
+      "date_effective": null,
+      "title_original": "Sanctions for AI-fabricated citations: decisions of 2026-12-14 – 2026-12-18",
+      "title_ru": "Санкции за выдуманные ИИ ссылки: сводка решений за 14.12.2026 – 18.12.2026",
+      "identifier": null,
+      "summary_ru": "Новых подтверждённых решений с прошлого отчёта: 7, из них против сторон без адвоката — 4. Lawson v. Dunseth, No. 129,688 (Kan. Ct. App., 18.12.2026): сторона без адвоката обязана запрашивать разрешение на каждую подачу в этот суд, прилагать копии всех источников и заявление об их проверке под страхом ответственности за лжесвидетельство; непроверенное создание ссылок с помощью ИИ не признано разумным вспомогательным средством по закону о правах инвалидов (ADA). Costa v. Rhoney, No. 9:26-CV-2546 (N.D.N.Y., 17.12.2026): предупреждён представитель государства, сославшийся на несуществующее решение и исказивший позицию суда. Johnson v. Arnett, No. 1 CA-CV 26-0170 (Ariz. Ct. App., 16.12.2026): $1 000 и расходы оппонента лично с адвоката за неточности в исправленной жалобе; первая была исключена из-за несуществующего дела, и за неё уже взыскано $8 860,97 (об ИИ суд не упоминал). Также учтены South v. Stoffer (Ind. Ct. App., 18.12), Howard v. Environmental Fluids (D. Ariz., 16.12), Washington v. LoanDepot.com (D.D.C., 16.12) — без денежных санкций — и Tulli v. 145 Collision (N.Y. Sup. Ct., 14.12) — взысканы расходы оппонента, размер определят позже.",
+      "key_rule_ru": "Меры различаются от предупреждения до обязанности прилагать копии источников и подтверждать их проверку; требование проверять ссылки распространяется и на представителей государства, и на стороны без адвоката.",
+      "quote_original": null,
+      "ru_relevance": "Аргумент о единых требованиях к проверке ссылок для всех участников процесса; практический приём для бюро — прилагать копии цитируемых актов с выделенными фрагментами.",
+      "significance": 2,
+      "significance_reason": "Сводная запись о рядовых решениях и решениях против сторон без адвоката.",
+      "source_url": "https://www.damiencharlotin.com/documents/3654/Lawson_v._Dunseth_USA_18-12-2026.pdf",
+      "source_language": "en",
+      "secondary_urls": [
+        "https://www.damiencharlotin.com/documents/3655/South_v._Stoffer_USA_18-12-2026.pdf",
+        "https://www.damiencharlotin.com/documents/3649/Costa_v._Rhoney_USA.pdf",
+        "https://www.damiencharlotin.com/documents/3652/Johnson_v._Arnett_USA_16-12-2026.pdf",
+        "https://www.damiencharlotin.com/documents/3647/Howard_v._Environmental_Fluids_USA_16-12-2026.pdf",
+        "https://www.damiencharlotin.com/documents/3653/Washington_v._LoanDepot.com_USA.pdf",
+        "https://www.damiencharlotin.com/documents/3651/Tulli_v._145_Collision_USA_14-12-2026.pdf"
+      ],
+      "verification": "первоисточник",
+      "follow_up": null,
+      "tags": [
+        "US-KS",
+        "US-IN",
+        "US-NY",
+        "US-AZ",
+        "US-DC",
+        "выдуманные_ссылки",
+        "сводная_запись"
+      ]
+    }
+  ]
+}
