@@ -1,0 +1,161 @@
+{
+  "run_date": "2026-12-23",
+  "window_from": "22.12.2026",
+  "fetch_mode": "страницы",
+  "events": [
+    {
+      "event_id": "ES-ICAB-curso-ia-no-tecnicos-2ed-2027-03",
+      "date_event": "2027-03-02",
+      "group": "II",
+      "country": "Испания",
+      "org": "ICAB",
+      "type": "курс_ИИ",
+      "summary": "На сайте ICAB открыта запись на курс «Curso Tecnología y Derecho: Aplicación de la IA para no técnicos (2a edición)»: 6 занятий по 2 часа (всего 12 учебных часов), по вторникам и четвергам с 02.03 по 18.03.2027, 14:00–16:00, очно в ICAB и онлайн через Zoom. Программа: введение в ИИ для адвокатов (виды ИИ, ограничения, предвзятость и галлюцинации, базовые правила), ИИ-агенты для повседневной работы (два занятия: автоматизация задач, анализ документов, почта, собственные ассистенты), структурирование данных с помощью ИИ, визуальные материалы с ИИ, оркестрация (поиск судебной практики без галлюцинаций, сопоставление данных из нескольких PDF). Плата — от 55 до 195 евро в зависимости от категории участника. В блоке рекомендаций той же страницы названы также «Máster Inteligencia Artificial y Derecho, Edición ICAB 2027-2028» (05.10.2027–04.07.2028) и практикум для адвокатов старшего возраста «BDS.Séniors: Aprender a comunicarnos con la inteligencia artificial» (16.02.2027). Дата публикации на странице не указана.",
+      "level": "М2",
+      "impact": "Готовая структура 12-часового практикума М2 (агенты, работа с данными, оркестрация, проверка галлюцинаций) с пониженной ценой для молодых адвокатов — образец для нашего практикума.",
+      "verification": "ПРОВЕРЕНО",
+      "url": "https://icab.es/es/formacion/cursos/Curso-Tecnologia-y-Derecho-Aplicacion-de-la-IA-para-no-tecnicos-2027/",
+      "change": "новое",
+      "importance": 2
+    },
+    {
+      "event_id": "DE-BRAK-mitteilungen-6-2026-ki-berufsrecht-2026-12",
+      "date_event": "2026-12-22",
+      "group": "I",
+      "country": "Германия",
+      "org": "BRAK",
+      "type": "иное",
+      "summary": "22.12.2026 BRAK в рассылке «Nachrichten aus Berlin» (Ausgabe 26/2026) сообщила о выходе BRAK-Mitteilungen 6/2026 и BRAK-Magazin 6/2026. ИИ назван сквозной темой номера BRAK-Mitteilungen: статья о совместимости правового консультирования с помощью ИИ с RDG (закон о правовых услугах); в рубрике «Stichwort Berufsrecht» — об обязанности добросовестного осуществления профессии (§ 43 BRAO) и о том, когда некритичное перенесение «галлюцинаций» ИИ становится проблемой профессионального права; в разделе судебной практики — комментарий о галлюцинациях ИИ в процессуальных документах. В BRAK-Magazin — в том числе о видимости адвокатских бюро в эпоху ИИ.",
+      "level": "М1",
+      "impact": "Материал для содержания базового модуля М1 (профессиональные обязанности при работе с ИИ, проверка результатов). Это журнальные публикации, а не руководство или норма BRAK, и новых требований к обучению они не вводят.",
+      "verification": "ПРОВЕРЕНО",
+      "url": "https://www.brak.de/newsroom/newsletter/nachrichten-aus-berlin/2026/ausgabe-26-2026-v-22122026/brak-mitteilungen-brak-magazin-neue-ausgaben/",
+      "change": "новое",
+      "importance": 1
+    }
+  ],
+  "unreachable": [
+    {
+      "code": "BE-AVB-01",
+      "name": "Academy AVOCATS.BE — «Nos formations»",
+      "url": "https://academy.avocats.be/formations",
+      "reason": "нет ответа (таймаут или обрыв соединения)"
+    },
+    {
+      "code": "FR-PAR-01",
+      "name": "Академия ИИ Парижской коллегии адвокатов",
+      "url": "https://www.avocatparis.org/le-barreau-de-paris-lance-son-academie-ia-pour-former-les-avocats-une-intelligence-artificielle",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "FR-SKL-01",
+      "name": "Платформа Skilia (курс ИИ для адвокатов)",
+      "url": "https://formation.lefebvre-dalloz.fr/skilia",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "GB-LS-03",
+      "name": "Мероприятия секции Risk and Compliance",
+      "url": "https://communities.lawsociety.org.uk/risk-and-compliance/events",
+      "reason": "HTTP 405 — сайт отклоняет автоматический запрос"
+    },
+    {
+      "code": "IL-IBA-02",
+      "name": "Повышение квалификации 2023 (онлайн-семинары)",
+      "url": "https://www.israelbar.org.il/magazine/online_seminars_2023/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "IT-OAM-01",
+      "name": "Новости Миланской коллегии адвокатов",
+      "url": "https://www.ordineavvocatimilano.it/it/news/2024/p100",
+      "reason": "нет ответа (таймаут или обрыв соединения)"
+    },
+    {
+      "code": "RU-APKK-01",
+      "name": "АП Краснодарского края — новости (на сайте ФПА)",
+      "url": "https://fparf.ru/news/chamber/advokatskaya-palata-krasnodarskogo-kraya/",
+      "reason": "HTTP 555 — вместо страницы выдана проверка «нажмите Продолжить» (защита от автоматических запросов)"
+    },
+    {
+      "code": "RU-APRO-01",
+      "name": "АП Ростовской области — новости палаты",
+      "url": "https://apro.fparf.ru/news/chamber/",
+      "reason": "HTTP 555 — вместо страницы выдана проверка «нажмите Продолжить» (защита от автоматических запросов)"
+    },
+    {
+      "code": "RU-FPA-01",
+      "name": "Вебинары ФПА РФ",
+      "url": "https://fparf.ru/education/webinars/",
+      "reason": "HTTP 555 — вместо страницы выдана проверка «нажмите Продолжить» (защита от автоматических запросов)"
+    },
+    {
+      "code": "RU-FPA-02",
+      "name": "Обучающие мероприятия ФПА (включая Высшие курсы)",
+      "url": "https://fparf.ru/education/events/",
+      "reason": "HTTP 555 — вместо страницы выдана проверка «нажмите Продолжить» (защита от автоматических запросов)"
+    },
+    {
+      "code": "RU-FPA-03",
+      "name": "Новости ФПА",
+      "url": "https://fparf.ru/news/fpa/",
+      "reason": "HTTP 555 — вместо страницы выдана проверка «нажмите Продолжить» (защита от автоматических запросов)"
+    },
+    {
+      "code": "RU-FPA-06",
+      "name": "ФПА РФ — рубрика «Искусственный интеллект»",
+      "url": "https://fparf.ru/rubric/iskusstvennyy-intellekt/",
+      "reason": "HTTP 555 — вместо страницы выдана проверка «нажмите Продолжить» (защита от автоматических запросов)"
+    },
+    {
+      "code": "RU-FPA-07",
+      "name": "ФПА РФ — рубрика «IT и адвокатура»",
+      "url": "https://fparf.ru/rubric/it-i-advokatura/",
+      "reason": "HTTP 555 — вместо страницы выдана проверка «нажмите Продолжить» (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-01",
+      "name": "Центр инноваций ABA: ИИ",
+      "url": "https://www.americanbar.org/groups/centers_commissions/center-for-innovation/artificial-intelligence/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-02",
+      "name": "Центр инноваций ABA: ИИ и юридическое образование",
+      "url": "https://www.americanbar.org/groups/centers_commissions/center-for-innovation/artificial-intelligence/ai-in-legal-education/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-03",
+      "name": "Центр инноваций ABA: вебинары по ИИ (архив)",
+      "url": "https://www.americanbar.org/groups/centers_commissions/center-for-innovation/artificial-intelligence/past-webinars/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-05",
+      "name": "ABA Learning Center (CLE): курсы по ИИ",
+      "url": "https://learningcenter.americanbar.org/courses?courses%5Bquery%5D=artificial+intelligence",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-06",
+      "name": "Legal Technology Resource Center (Law Practice Division)",
+      "url": "https://www.americanbar.org/groups/law_practice/resources/legal-technology-resource-center/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-TX-TBCLE-01",
+      "name": "Календарь мероприятий и вебкастов",
+      "url": "https://www.texasbarcle.com/new/EventsCalendar.asp",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-TX-TBCLE-02",
+      "name": "Список курсов",
+      "url": "https://www.texasbarcle.com/new/courselist.asp",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    }
+  ],
+  "source_proposals": [],
+  "notes": "WebFetch в этой сессии недоступен; страницы плана открыты запасной загрузкой через curl (fetch_pages.py): из 99 запланированных открылись 79, 20 недоступны (см. раздел недоступных). Все страницы fparf.ru (RU-FPA-01, -02, -03, -06, -07, RU-APKK-01) и apro.fparf.ru (RU-APRO-01) вернули HTTP 555 и вместо содержимого — проверку «нажмите кнопку Продолжить» (защита от автоматических запросов). Проверку не обходил; один повтор RU-FPA-03 дал тот же ответ. Поэтому сайт ФПА РФ в этом запуске не проверен. Поиск новостей ФПА за 22–23.12.2026 ничего не дал; лента «Адвокатской газеты» (RU-AG-01) открылась, материалов об обучении ИИ за 21–22.12.2026 в ней нет. Запуск выполнен в новом рабочем окружении: копий страниц прошлых запусков нет, поэтому сравнение с предыдущими копиями (поиск недатированных изменений в каталогах курсов) не выполнялось — учтены фрагменты с датами окна и поиск. Курс ICAB найден поиском: в загруженном тексте общей страницы курсов ES-ICAB-01 он не отображается, дата публикации на странице курса не указана; в реестре событий его не было. В поисковой выдаче окончание курса указано как 25.03.2027, на странице курса — 18.03.2027; в событии указаны данные страницы. Поиск: 10 запросов (русский ×2, итальянский, испанский, португальский, польский, нидерландский, датский, японский, английский); других материалов, датированных в окне, не найдено (курс СПбИА «Нейросети для юриста» на 25.01–12.02.2027 и d.lgs. 179/2026 в Италии уже учтены). Не включено, так как не относится к предмету: сообщения Law Society of British Columbia от 22.12.2026 о дисциплинарных штрафах (без связи с ИИ-обучением)."
+}
