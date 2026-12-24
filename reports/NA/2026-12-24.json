@@ -1,0 +1,120 @@
+{
+  "agent_code": "NA",
+  "period": {
+    "start": "2026-12-17",
+    "end": "2026-12-24"
+  },
+  "generated_at": "2026-12-24",
+  "coverage_note": "Проверено: запросов 55 (США — 30, Канада — 25, включая 9 французских), поисков по доменам 8, вызовов Legal Data Hunter 8 (по Канаде выдача пустая). База AI Hallucination Cases (обновлена 23.12.2026) и AI Discovery (16.12.2026) открыты: новых решений за период, кроме учтённых ранее, нет. Недоступно: courtready.ca (поиск по домену выполнен), трекер Ropes & Gray, nycourts.gov (403), тексты на courtlistener.com. Исключено: Doc App v. Leafwell (M.D. Fla., 14.12.2026; текст прочитан: адвокат обязан уплатить оппоненту 32 160 долларов из-за выдуманных ИИ ссылок) — вынесено до периода, первая публикация в периоде не подтверждена; Wilkins v. KinderCare (D. Colo., 17.12) — предупреждение стороне без адвоката о качестве документов, выдуманных ссылок и меры нет; New York Law Journal (22.12) о 12 решениях двух судей Манхэттена с ложными ссылками — участие ИИ не установлено, второго авторитетного источника нет. Новых событий не найдено: FRE 707/901(c), FRCP 11, AI Task Force, Nippon Life v. OpenAI, мнение Florida Bar 27-1, Федеральный суд Канады, CJC, LSO, LSBC, FLSC, Barreau du Québec, суды Квебека. Чужая зона: руководство CEPEJ о доказательствах, созданных ИИ (Совет Европы), практическая записка Law Society of England and Wales.",
+  "items": [
+    {
+      "item_id": "NA-20261224-001",
+      "jurisdiction": "US",
+      "jurisdiction_name_ru": "США — Калифорния",
+      "issuer_original": "California Court of Appeal, First, Fourth, Fifth and Sixth Appellate Districts",
+      "issuer_ru": "Апелляционный суд Калифорнии (первый, четвёртый, пятый и шестой округа)",
+      "issuer_type": "суд",
+      "category": "правила_судов",
+      "doc_type": "правила_суда",
+      "status": "принят",
+      "date_published": "2026-12-23",
+      "date_effective": "2027-01-01",
+      "title_original": "In re: Order of the Administrative Presiding Justice, Misc. Order No. 2026-1 (Fifth Appellate District)",
+      "title_ru": "Приказ председательствующего судьи № 2026-1 (пятый апелляционный округ) и аналогичные приказы других округов о раскрытии использования генеративного ИИ",
+      "identifier": "Misc. Order No. 2026-1 (Cal. Ct. App. 5th Dist.)",
+      "summary_ru": "Перед вступлением в силу 01.01.2027 нормы закона штата (Bus. & Prof. Code § 6068.1(a)(3)(C)) суды ввели временную форму раскрытия: пятый и шестой округа — 23.12.2026, первый — 21.12.2026, первое отделение четвёртого округа — 22.12.2026 (приказ № 122226 заменил приказ № 121526 от 15.12.2026). Адвокат, использовавший генеративный ИИ, указывает это в брифах, петициях и иных документах с правовыми ссылками. Он также удостоверяет, что принял разумные меры для проверки результатов ИИ, включая все ссылки на решения и законы, и исправил ошибки. Заявления о продлении срока исключены. Третье отделение четвёртого округа приказом от 16.12.2026 требует только раскрытия, без удостоверения проверки. Приказы действуют до принятия местных правил.",
+      "key_rule_ru": "Адвокат, готовивший апелляционный документ с генеративным ИИ, обязан раскрыть это суду, а в большинстве перечисленных судов — и удостоверить проверку результатов.",
+      "quote_original": "I certify under Business and Professions Code section 6068.1, subdivision (a)(3)(C) that I used generative artificial intelligence to assist in creating this document.",
+      "ru_relevance": "Готовая формулировка удостоверения, которую можно взять за образец для внутреннего контроля в бюро: отметка об использовании ИИ и подтверждение проверки каждой ссылки. Показывает вероятное направление регулирования; в РФ не обязательна.",
+      "significance": 3,
+      "significance_reason": "Правила отдельных апелляционных судов для всех дел, которые вводят порядок исполнения закона штата.",
+      "source_url": "https://appellate.courts.ca.gov/system/files/local-rules/misc-order-no-2026-1.pdf",
+      "source_language": "en",
+      "secondary_urls": [
+        "https://appellate.courts.ca.gov/district-courts/6dca/rules-forms-filing/local-rules-orders",
+        "https://appellate.courts.ca.gov/system/files/general/misc-order-2026-1.pdf",
+        "https://appellate.courts.ca.gov/system/files/local-rules/misc-order-122226.pdf",
+        "https://appellate.courts.ca.gov/system/files/local-rules/misc-order-2026-01.pdf",
+        "https://appellate.courts.ca.gov/system/files/local-rules/misc-order-121526.pdf"
+      ],
+      "verification": "первоисточник",
+      "follow_up": "01.01.2027 — вступление в силу § 6068.1; принятие местных правил и единого правила штата (California Rules of Court); приказ третьего округа (на 24.12.2026 не найден).",
+      "tags": [
+        "US-CA",
+        "раскрытие_использования_ИИ",
+        "проверка_ссылок",
+        "апелляционные_суды"
+      ]
+    },
+    {
+      "item_id": "NA-20261224-002",
+      "jurisdiction": "US",
+      "jurisdiction_name_ru": "США — Калифорния",
+      "issuer_original": "California Court of Appeal, Second Appellate District",
+      "issuer_ru": "Апелляционный суд Калифорнии, второй округ",
+      "issuer_type": "суд",
+      "category": "правила_судов",
+      "doc_type": "правила_суда",
+      "status": "принят",
+      "date_published": "2026-12-21",
+      "date_effective": "2027-02-19",
+      "title_original": "Rule 10. Generative AI disclosure and verification of citations",
+      "title_ru": "Правило 10. Раскрытие использования генеративного ИИ и проверка ссылок",
+      "identifier": "Local Rule 10 (Cal. Ct. App. 2d Dist.)",
+      "summary_ru": "Второй апелляционный округ объявил о принятии местного правила 10. Адвокат прилагает последней страницей к каждому брифу, петиции, ходатайству и возражению на него сертификат: использовался ли генеративный ИИ и для каких задач (поиск, анализ материалов дела, черновик, редактирование, проверка ссылок и другие). Сертификат нужен и тогда, когда ИИ не применялся; в нём адвокат подтверждает, что лично проверил все ссылки. На стороны без адвоката и на заявления о продлении срока правило не распространяется. Документ без сертификата не отклоняют, но секретариат может потребовать его в течение 10 дней. Суд рекомендует использовать сертификат с 01.01.2027.",
+      "key_rule_ru": "Каждый основной документ адвоката в этом суде должен содержать сертификат об использовании ИИ и о личной проверке всех ссылок.",
+      "quote_original": "The court will draw no inference about the merits of a document from the contents of its certificate.",
+      "ru_relevance": "Модель внутреннего чек-листа бюро: перечень задач, порученных ИИ, и личное подтверждение проверки ссылок к каждому документу. Аргумент, что раскрытие ИИ само по себе не порочит документ. В РФ не обязательна.",
+      "significance": 3,
+      "significance_reason": "Местное правило отдельного апелляционного суда для всех дел с более подробной моделью раскрытия, чем в других округах штата.",
+      "source_url": "https://appellate.courts.ca.gov/system/files/local-rules/second-appellate-district-local-rule-10.pdf",
+      "source_language": "en",
+      "secondary_urls": [
+        "https://appellate.courts.ca.gov/district-courts/2dca/news/notice-counsel-ai-disclosure-required-starting-january-1-2027",
+        "https://appellate.courts.ca.gov/system/files/forms-filing/local-rule-10-disclosure-and-citation-certificate.pdf"
+      ],
+      "verification": "первоисточник",
+      "follow_up": "19.02.2027 — вступление в силу; правило прекратит действие, когда вступит в силу единое правило штата о раскрытии ИИ.",
+      "tags": [
+        "US-CA",
+        "раскрытие_использования_ИИ",
+        "проверка_ссылок",
+        "сертификат"
+      ]
+    },
+    {
+      "item_id": "NA-20261224-003",
+      "jurisdiction": "US",
+      "jurisdiction_name_ru": "США (суды разных уровней)",
+      "issuer_original": "U.S. federal and state courts",
+      "issuer_ru": "суды США",
+      "issuer_type": "суд",
+      "category": "санкции_за_ошибки_ИИ",
+      "doc_type": "иное",
+      "status": "решение_вынесено",
+      "date_published": "2026-12-21",
+      "date_effective": null,
+      "title_original": "Sanctions for AI-fabricated citations: decisions of 2026-12-21 – 2026-12-21",
+      "title_ru": "Санкции за выдуманные ИИ ссылки: сводка решений за 21.12.2026",
+      "identifier": null,
+      "summary_ru": "Новых подтверждённых решений с прошлого отчёта: 1, против стороны без адвоката. Raz v. Beith David Educational Center, No. B348865 (Cal. Ct. App., 21.12.2026, не для публикации): апеллянт добился отмены решения, но в его брифе были выдуманные цитаты из двух реальных дел. Суд предположил, что их создал ИИ, сделал апеллянту замечание и отказал ему в возмещении апелляционных расходов; других санкций суд не применил.",
+      "key_rule_ru": "Даже выигравшая сторона может лишиться возмещения расходов, если в её документе есть выдуманные цитаты.",
+      "quote_original": null,
+      "ru_relevance": "Аргумент при распределении судебных расходов: недобросовестное процессуальное поведение, включая ложные цитаты, может влиять на их возмещение даже выигравшей стороне. В РФ решение не обязательно.",
+      "significance": 2,
+      "significance_reason": "Сводная запись с одним неопубликованным решением против стороны без адвоката.",
+      "source_url": "https://www4.courts.ca.gov/opinions/nonpub/B348865.PDF",
+      "source_language": "en",
+      "secondary_urls": [],
+      "verification": "первоисточник",
+      "follow_up": null,
+      "tags": [
+        "US-CA",
+        "выдуманные_цитаты",
+        "судебные_расходы",
+        "стороны_без_адвоката",
+        "сводная_запись"
+      ]
+    }
+  ]
+}
