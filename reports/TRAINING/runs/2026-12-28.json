@@ -1,0 +1,250 @@
+{
+  "run_date": "2026-12-28",
+  "window_from": "25.12.2026",
+  "fetch_mode": "страницы",
+  "events": [],
+  "unreachable": [
+    {
+      "code": "AU-LCA-01",
+      "name": "ИИ и юридическая профессия (портал ресурсов)",
+      "url": "https://www.lawcouncil.au/policy-agenda/advancing-the-profession/artificial-intelligence-and-the-legal-profession",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "AU-LCA-02",
+      "name": "Сотрудничество с Федеральным судом по руководству о генеративном ИИ",
+      "url": "https://lawcouncil.au/media/news/law-council-collaborates-with-federal-court-on-generative-ai-guidelines-for-legal-proceedings",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "BE-AVB-01",
+      "name": "Academy AVOCATS.BE — «Nos formations»",
+      "url": "https://academy.avocats.be/formations",
+      "reason": "нет ответа (таймаут или обрыв соединения)"
+    },
+    {
+      "code": "BE-AVB-02",
+      "name": "Atelier «De l'automatisation à l'IA»",
+      "url": "https://academy.avocats.be/formations/atelier/de-lautomatisation-lintelligence-artificielle",
+      "reason": "нет ответа (таймаут или обрыв соединения)"
+    },
+    {
+      "code": "BE-AVB-03",
+      "name": "La Tribune — «IA4AVOCATS»",
+      "url": "https://latribune.avocats.be/fr/ia4avocats",
+      "reason": "нет ответа (таймаут или обрыв соединения)"
+    },
+    {
+      "code": "BE-OVB-01",
+      "name": "Richtlijnen voor advocaten rond gebruik van AI",
+      "url": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/digitalisering/richtlijnen-voor-advocaten-rond-gebruik-van-artificiele-intelligentie",
+      "reason": "HTTP 429 — сайт ограничил частоту запросов"
+    },
+    {
+      "code": "BE-OVB-03",
+      "name": "Codex deontologie — Permanente vorming",
+      "url": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/deontologie/codex-deontologie-voor-advocaten/deel-ii-toegang-tot-het-beroep-stage-en-vorming/hoofdstuk-3-permanente-vorming",
+      "reason": "HTTP 429 — сайт ограничил частоту запросов"
+    },
+    {
+      "code": "FR-PAR-01",
+      "name": "Академия ИИ Парижской коллегии адвокатов",
+      "url": "https://www.avocatparis.org/le-barreau-de-paris-lance-son-academie-ia-pour-former-les-avocats-une-intelligence-artificielle",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "FR-SKL-01",
+      "name": "Платформа Skilia (курс ИИ для адвокатов)",
+      "url": "https://formation.lefebvre-dalloz.fr/skilia",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "GB-LS-03",
+      "name": "Мероприятия секции Risk and Compliance",
+      "url": "https://communities.lawsociety.org.uk/risk-and-compliance/events",
+      "reason": "HTTP 405 — сайт отклоняет автоматический запрос"
+    },
+    {
+      "code": "IE-BOI-01",
+      "name": "Компетентностная рамка CPD (2021)",
+      "url": "https://members.lawlibrary.ie/app/uploads/2021/04/Competency-framework-for-CPD-approved.pdf",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "IE-BOI-02",
+      "name": "Bar Review (окт. 2025) — тема ИИ",
+      "url": "https://www.lawlibrary.ie/app/uploads/securepdfs/2025/10/The_Bar_Review_October2025_web.pdf",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "IL-IBA-01",
+      "name": "Журнал «Профессиональная этика» № 72",
+      "url": "https://www.israelbar.org.il/magazine/professional_ethics_issue_72/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "IL-IBA-02",
+      "name": "Повышение квалификации 2023 (онлайн-семинары)",
+      "url": "https://www.israelbar.org.il/magazine/online_seminars_2023/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "JP-JFBA-03",
+      "name": "Газета JFBA № 607 (лекция «Генеративный ИИ и юридическая практика»)",
+      "url": "https://www.nichibenren.or.jp/document/newspaper/year/2024/607.html",
+      "reason": "HTTP 406"
+    },
+    {
+      "code": "NL-NOVA-01",
+      "name": "Aanbevelingen AI in de advocatuur",
+      "url": "https://www.advocatenorde.nl/voor-advocaten/digitalisering-ai/aanbevelingen-ai-de-advocatuur",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "RU-AG-01",
+      "name": "«Адвокатская газета» — Объявления / События",
+      "url": "https://www.advgazeta.ru/obiavleniya/sobytiya/",
+      "reason": "нет ответа (обрыв соединения; повтор с меньшей параллельностью тоже не удался)"
+    },
+    {
+      "code": "RU-APKK-01",
+      "name": "АП Краснодарского края — новости (на сайте ФПА)",
+      "url": "https://fparf.ru/news/chamber/advokatskaya-palata-krasnodarskogo-kraya/",
+      "reason": "нет ответа (обрыв соединения; повтор с меньшей параллельностью тоже не удался)"
+    },
+    {
+      "code": "RU-APRO-01",
+      "name": "АП Ростовской области — новости палаты",
+      "url": "https://apro.fparf.ru/news/chamber/",
+      "reason": "нет ответа (обрыв соединения; повтор с меньшей параллельностью тоже не удался)"
+    },
+    {
+      "code": "RU-FPA-01",
+      "name": "Вебинары ФПА РФ",
+      "url": "https://fparf.ru/education/webinars/",
+      "reason": "нет ответа (обрыв соединения; повтор с меньшей параллельностью тоже не удался)"
+    },
+    {
+      "code": "RU-FPA-02",
+      "name": "Обучающие мероприятия ФПА (включая Высшие курсы)",
+      "url": "https://fparf.ru/education/events/",
+      "reason": "нет ответа (обрыв соединения; повтор с меньшей параллельностью тоже не удался)"
+    },
+    {
+      "code": "RU-FPA-03",
+      "name": "Новости ФПА",
+      "url": "https://fparf.ru/news/fpa/",
+      "reason": "нет ответа (обрыв соединения; повтор с меньшей параллельностью тоже не удался)"
+    },
+    {
+      "code": "RU-FPA-04",
+      "name": "Стандарт профессионального обучения и повышения профессионального уровня адвокатов",
+      "url": "https://fparf.ru/documents/fpa-rf/documents-of-the-congress/the-standard-of-professional-training-and-improvement-of-professional-level-of-lawyers/",
+      "reason": "нет ответа (обрыв соединения; повтор с меньшей параллельностью тоже не удался)"
+    },
+    {
+      "code": "RU-FPA-05",
+      "name": "Документы по повышению профессионального уровня",
+      "url": "https://fparf.ru/education/documents/",
+      "reason": "нет ответа (обрыв соединения; повтор с меньшей параллельностью тоже не удался)"
+    },
+    {
+      "code": "RU-FPA-06",
+      "name": "ФПА РФ — рубрика «Искусственный интеллект»",
+      "url": "https://fparf.ru/rubric/iskusstvennyy-intellekt/",
+      "reason": "нет ответа (обрыв соединения; повтор с меньшей параллельностью тоже не удался)"
+    },
+    {
+      "code": "RU-FPA-07",
+      "name": "ФПА РФ — рубрика «IT и адвокатура»",
+      "url": "https://fparf.ru/rubric/it-i-advokatura/",
+      "reason": "нет ответа (обрыв соединения; повтор с меньшей параллельностью тоже не удался)"
+    },
+    {
+      "code": "SG-SAL-01",
+      "name": "Новость SAL об обязательном CPD для всех практикующих",
+      "url": "https://sal.org.sg/articles/continuing-professional-development-will-be-compulsory-for-all-legal-practitioners/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-01",
+      "name": "Центр инноваций ABA: ИИ",
+      "url": "https://www.americanbar.org/groups/centers_commissions/center-for-innovation/artificial-intelligence/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-02",
+      "name": "Центр инноваций ABA: ИИ и юридическое образование",
+      "url": "https://www.americanbar.org/groups/centers_commissions/center-for-innovation/artificial-intelligence/ai-in-legal-education/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-03",
+      "name": "Центр инноваций ABA: вебинары по ИИ (архив)",
+      "url": "https://www.americanbar.org/groups/centers_commissions/center-for-innovation/artificial-intelligence/past-webinars/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-04",
+      "name": "Formal Opinion 512 о генеративном ИИ (PDF)",
+      "url": "https://www.americanbar.org/content/dam/aba/administrative/professional_responsibility/ethics-opinions/aba-formal-opinion-512.pdf",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-05",
+      "name": "ABA Learning Center (CLE): курсы по ИИ",
+      "url": "https://learningcenter.americanbar.org/courses?courses%5Bquery%5D=artificial+intelligence",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-06",
+      "name": "Legal Technology Resource Center (Law Practice Division)",
+      "url": "https://www.americanbar.org/groups/law_practice/resources/legal-technology-resource-center/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-07",
+      "name": "Сводка рабочих групп по ИИ при коллегиях штатов",
+      "url": "https://www.americanbar.org/groups/centers_commissions/center-for-innovation/state-ai-task-force-information/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-NY-CLEB-01",
+      "name": "FAQ для опытных адвокатов",
+      "url": "https://www.nycourts.gov/continuing-legal-education-cle/faqs-experienced-attorneys",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-NY-CLEB-02",
+      "name": "Program Rules: обзор изменений",
+      "url": "https://www.nycourts.gov/continuing-legal-education-cle/program-rules-highlights-changes",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-TX-TBCLE-01",
+      "name": "Календарь мероприятий и вебкастов",
+      "url": "https://www.texasbarcle.com/new/EventsCalendar.asp",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-TX-TBCLE-02",
+      "name": "Список курсов",
+      "url": "https://www.texasbarcle.com/new/courselist.asp",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "PT-OA-01",
+      "name": "Курс «Ответственный ИИ в юридической практике» (Formação OA)",
+      "url": "https://formacao.oa.pt/formacao/ia-responsavel-na-pratica-juridica/",
+      "reason": "вместо страницы выдана проверка браузера «One moment, please…» (защита от автоматических запросов)"
+    }
+  ],
+  "source_proposals": [
+    {
+      "name": "Deutscher AnwaltVerlag • Institut der Anwaltschaft GmbH — интенсивный курс «KI für Anwaltskanzleien – mit Zertifikat»",
+      "url": "https://anwaltspraxis-magazin.de/?p=38905",
+      "why": "Платный курс для адвокатских бюро с сертификатом «Experte für KI in der Rechtsbranche» после итогового теста: два живых вебинара по 4 часа — 20.01.2027 и 18.02.2027 (на странице указан и второй набор дат: 25.05 и 16.06.2027); 849 € без НДС за весь курс, 499 € за модуль. Страница обновлена 30.11.2026; правообладатель по подвалу страницы — Deutscher AnwaltVerlag • Institut der Anwaltschaft GmbH. В реестре такого источника нет."
+    }
+  ],
+  "notes": "WebFetch в этой сессии недоступен; страницы плана открыты запасной загрузкой через curl (fetch_pages.py). Понедельник — план уровней A+B: из 205 запланированных открылись 166, 39 недоступны (см. раздел недоступных). Главный пробел — группа РФ: страницы ФПА РФ (RU-FPA-01…07), «Адвокатской газеты» (RU-AG-01), apro.fparf.ru (RU-APRO-01) и RU-APKK-01 не открылись — соединение через прокси обрывалось посреди обмена (обрыв туннеля, а не запрет доступа). Один повтор с меньшей параллельностью (3 потока, тайм-аут 60 с) дал тот же результат; при повторе открылись RU-APMO-02 и PL-NRA-02. Публикации ФПА РФ и «АГ» за 25–28.12.2026 по первоисточнику не проверены. Три поисковых запроса на русском материалов по обучению ИИ, датированных 25–28.12.2026, не нашли. Проверить в следующем запуске. PT-OA-01 снова выдала проверку браузера «One moment, please…» вместо страницы. Сравнение страниц уровня A с копиями от 23–25.12.2026 дало только ложные срабатывания: GB-LS-01 — изменилась дата печати; KR-KBA-01 — счётчики скачиваний. Для 89 страниц уровня B копий для сравнения в этом контейнере нет: они проверены только по датам в окне. Все совпадения не относятся к предмету: GB-LS-04 — дата печати; KR-KBA-02 — время последней правки уже известной статьи; SG-SAL-02 — новости не об обучении ИИ; RU-APMO-01 — некролог 25.12.2026. Найдено поиском вне окна, в реестре событий нет. (1) Рекомендация № 2026-01 Ordre des avocats au Conseil d'État et à la Cour de cassation об ИИ от 02.04.2026 (PDF открыт); в ней, в частности, названо обучение ИИ для avocats aux Conseils — в ходе подготовки в IFRAC и в рамках непрерывного обучения. Дата за пределами окна, поэтому новым событием не включено; возможно, стоит учесть ретроспективно. (2) Курс Deutscher AnwaltVerlag • Institut der Anwaltschaft GmbH «KI für Anwaltskanzleien – mit Zertifikat»: страница обновлена 30.11.2026, предложен как источник. Поиск: 10 запросов (русский ×3, немецкий, французский, чешский, шведский, финский, корейский, английский); других материалов, датированных в окне, не найдено. 25–27.12.2026 — праздничные и выходные дни во многих странах реестра."
+}
