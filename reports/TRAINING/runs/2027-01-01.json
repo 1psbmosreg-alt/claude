@@ -1,0 +1,110 @@
+{
+  "run_date": "2027-01-01",
+  "window_from": "31.12.2026",
+  "fetch_mode": "страницы",
+  "events": [
+    {
+      "event_id": "US-NJ-CTS-cle-technology-ai-v-sile-2027-01",
+      "date_event": "2027-01-01",
+      "group": "III",
+      "country": "США — Нью-Джерси",
+      "org": "Верховный суд Нью-Джерси (NJ Courts)",
+      "type": "обязательность_норматив",
+      "summary": "С 01.01.2027 в Нью-Джерси действует требование: не менее 1 из 24 часов обязательного повышения квалификации (CLE) за двухлетний цикл должен быть посвящён «предметам, связанным с технологиями». Требование введено приказом Верховного суда штата от 26.03.2026 об изменении Rule 1:42-1 и CLE Regulations 103:1 и 201:1 (уведомление от 31.03.2026). В определение прямо включено развитие ИИ, в том числе генеративного, а также ответственное использование юридических технологий, работа с электронными доказательствами, кибербезопасность и конфиденциальность. Впервые отчитываются адвокаты за цикл, который заканчивается 31.12.2027 (отчёт в начале 2028 г.); общий объём CLE — 24 часа за два года — не меняется.",
+      "level": "М1",
+      "impact": "Пример обязательного норматива: отдельный минимальный час по технологиям и ИИ внутри прежнего объёма повышения квалификации, без увеличения нагрузки; довод за включение темы ИИ в обязательный базовый модуль М1.",
+      "verification": "ПРОВЕРЕНО",
+      "url": "https://www.njcourts.gov/notices/notice-and-order-continuing-legal-education-amendments-court-rule-r-142-1-and-cle",
+      "change": "новое",
+      "importance": 3
+    }
+  ],
+  "unreachable": [
+    {
+      "code": "AU-LCA-02",
+      "name": "Сотрудничество с Федеральным судом по руководству о генеративном ИИ",
+      "url": "https://lawcouncil.au/media/news/law-council-collaborates-with-federal-court-on-generative-ai-guidelines-for-legal-proceedings",
+      "reason": "нет ответа (обрыв соединения; повтор с меньшей параллельностью тоже не удался)"
+    },
+    {
+      "code": "BE-AVB-01",
+      "name": "Academy AVOCATS.BE — «Nos formations»",
+      "url": "https://academy.avocats.be/formations",
+      "reason": "нет ответа (обрыв соединения; повтор с меньшей параллельностью тоже не удался)"
+    },
+    {
+      "code": "FR-PAR-01",
+      "name": "Академия ИИ Парижской коллегии адвокатов",
+      "url": "https://www.avocatparis.org/le-barreau-de-paris-lance-son-academie-ia-pour-former-les-avocats-une-intelligence-artificielle",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "FR-SKL-01",
+      "name": "Платформа Skilia (курс ИИ для адвокатов)",
+      "url": "https://formation.lefebvre-dalloz.fr/skilia",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "GB-LS-03",
+      "name": "Мероприятия секции Risk and Compliance",
+      "url": "https://communities.lawsociety.org.uk/risk-and-compliance/events",
+      "reason": "HTTP 405 — сайт отклоняет автоматический запрос"
+    },
+    {
+      "code": "IL-IBA-02",
+      "name": "Повышение квалификации 2023 (онлайн-семинары)",
+      "url": "https://www.israelbar.org.il/magazine/online_seminars_2023/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-01",
+      "name": "Центр инноваций ABA: ИИ",
+      "url": "https://www.americanbar.org/groups/centers_commissions/center-for-innovation/artificial-intelligence/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-02",
+      "name": "Центр инноваций ABA: ИИ и юридическое образование",
+      "url": "https://www.americanbar.org/groups/centers_commissions/center-for-innovation/artificial-intelligence/ai-in-legal-education/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-03",
+      "name": "Центр инноваций ABA: вебинары по ИИ (архив)",
+      "url": "https://www.americanbar.org/groups/centers_commissions/center-for-innovation/artificial-intelligence/past-webinars/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-05",
+      "name": "ABA Learning Center (CLE): курсы по ИИ",
+      "url": "https://learningcenter.americanbar.org/courses?courses%5Bquery%5D=artificial+intelligence",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-ABA-06",
+      "name": "Legal Technology Resource Center (Law Practice Division)",
+      "url": "https://www.americanbar.org/groups/law_practice/resources/legal-technology-resource-center/",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-TX-TBCLE-01",
+      "name": "Календарь мероприятий и вебкастов",
+      "url": "https://www.texasbarcle.com/new/EventsCalendar.asp",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    },
+    {
+      "code": "US-TX-TBCLE-02",
+      "name": "Список курсов",
+      "url": "https://www.texasbarcle.com/new/courselist.asp",
+      "reason": "HTTP 403 — доступ запрещён (защита от автоматических запросов)"
+    }
+  ],
+  "source_proposals": [
+    {
+      "name": "NJ Courts — уведомление и приказ о требовании CLE по технологиям (окончательная редакция)",
+      "url": "https://www.njcourts.gov/notices/notice-and-order-continuing-legal-education-amendments-court-rule-r-142-1-and-cle",
+      "why": "В реестре (US-NJ-CTS-01) указана страница проекта изменений; окончательный приказ от 26.03.2026 с определением «technology-related subjects», включающим ИИ, 01.01.2027 открылся без ограничений. Подходит для уровня B."
+    }
+  ],
+  "notes": "WebFetch в этой сессии недоступен. Страницы плана открыты запасной загрузкой через curl (fetch_pages.py): из 99 запланированных открылись 86, 13 недоступны (см. раздел недоступных). При первой загрузке не открылись 14 страниц; три страницы с обрывом соединения загружены повторно с меньшей параллельностью: PL-NRA-01 открылась, AU-LCA-02 и BE-AVB-01 — нет. 01.01.2027 — праздничный день, новых публикаций на страницах реестра почти нет. ФПА РФ: страница новостей со вчерашнего дня не изменилась (кроме года в подвале сайта), последние материалы датированы 30.12.2026 и учтены в отчёте за 31.12.2026; дата «31 декабря 2026» на страницах ФПА — окончание конкурса адвокатских сайтов в разделе мероприятий. «АГ»: последние новости датированы 30.12.2026 и учтены вчера. АП Московской области, 31.12.2026 — новогоднее поздравление. ČAK (CZ-CAK-02): дата 1.1.2027 — в названии семинара об изменениях уголовно-правовых норм с 01.01.2027; к ИИ не относится. Сравнение с копиями страниц от 29–31.12.2026 дало только ложное срабатывание: GB-LS-01 — изменилась дата печати; SG-MINLAW-01 — изменилась только дата обновления страницы. Поиск: 10 запросов (немецкий, французский, чешский, шведский, датский, финский, корейский, английский, русский ×2). Событие по Нью-Джерси найдено через поиск; первоисточник открыт. Требование принято в марте 2026 г., до начала мониторинга, и в таблице не было; в отчёт оно включено, потому что вступило в силу в окне (01.01.2027). Остальные найденные материалы датированы вне окна: публикации «АГ» от 26.08.2025, 29.10.2025 и 21.09.2026 (открыты) — не включены."
+}
